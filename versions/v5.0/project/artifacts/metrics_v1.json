@@ -1,0 +1,103 @@
+{
+  "dataset": {
+    "train_size": 36,
+    "test_size": 9,
+    "labels": {
+      "positive": 15,
+      "neutral": 15,
+      "negative": 15
+    }
+  },
+  "baseline": {
+    "name": "majority_class",
+    "majority_label": "negative",
+    "accuracy": 0.3333333333333333,
+    "macro_f1": 0.16666666666666666,
+    "per_label": {
+      "negative": {
+        "precision": 0.3333333333333333,
+        "recall": 1.0,
+        "f1": 0.5
+      },
+      "neutral": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0
+      },
+      "positive": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0
+      }
+    }
+  },
+  "final_model": {
+    "name": "multinomial_naive_bayes_bow_char_ngrams",
+    "accuracy": 0.8888888888888888,
+    "macro_f1": 0.8857142857142857,
+    "per_label": {
+      "negative": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "neutral": {
+        "precision": 0.75,
+        "recall": 1.0,
+        "f1": 0.8571428571428571
+      },
+      "positive": {
+        "precision": 1.0,
+        "recall": 0.6666666666666666,
+        "f1": 0.8
+      }
+    },
+    "predictions": [
+      {
+        "text": "Доставка сильно задержалась, курьер не предупредил",
+        "true": "negative",
+        "predicted": "negative"
+      },
+      {
+        "text": "Товар пришел поврежденным, качество ужасное",
+        "true": "negative",
+        "predicted": "negative"
+      },
+      {
+        "text": "Цена завышена, покупкой недоволен",
+        "true": "negative",
+        "predicted": "negative"
+      },
+      {
+        "text": "Доставка была обычная, товар нормальный",
+        "true": "neutral",
+        "predicted": "neutral"
+      },
+      {
+        "text": "Заказ получил, особых впечатлений нет",
+        "true": "neutral",
+        "predicted": "neutral"
+      },
+      {
+        "text": "Цена средняя, качество тоже среднее",
+        "true": "neutral",
+        "predicted": "neutral"
+      },
+      {
+        "text": "Доставка приехала быстро, упаковка целая, товар отличный, спасибо",
+        "true": "positive",
+        "predicted": "positive"
+      },
+      {
+        "text": "Очень понравилось качество товара и вежливый сервис",
+        "true": "positive",
+        "predicted": "positive"
+      },
+      {
+        "text": "Цена приятная, заказ оформили без проблем",
+        "true": "positive",
+        "predicted": "neutral"
+      }
+    ]
+  }
+}
