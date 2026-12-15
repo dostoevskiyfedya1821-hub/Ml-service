@@ -1,0 +1,6 @@
+ReviewDesk 3.0 — verification
+PASS: fixed scenario benchmark 350 rows; 321 correct; accuracy 0.9171428571; macro F1 0.9180611135.
+PASS: JavaScript fit on baseline 111 samples matches original Python token log probabilities (max absolute error 8.88e-16; vocabulary 3214).
+PASS: add labelled example, fit, prediction changes neutral -> positive on new example; duplicate and benchmark-text exclusion; CSV upload, report export, deletion, reset, gratitude classification.
+PASS: restore fitted model and additional samples using simulated localStorage across page instances. Actual file:// storage is browser-dependent; Windows shortcut installer not run in this environment.
+Chromium/Linux, HTML via set_content, no JavaScript page errors. Synthetic benchmark with related template variations, not an external real-world test.

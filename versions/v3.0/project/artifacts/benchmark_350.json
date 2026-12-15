@@ -1,0 +1,1775 @@
+{
+  "size": 350,
+  "correct": 321,
+  "accuracy": 0.9171428571428571,
+  "macro_f1": 0.9180611134761837,
+  "per_label": {
+    "negative": {
+      "precision": 0.8492063492063492,
+      "recall": 0.9145299145299145,
+      "f1": 0.8806584362139918
+    },
+    "neutral": {
+      "precision": 0.9224137931034483,
+      "recall": 0.9224137931034483,
+      "f1": 0.9224137931034483
+    },
+    "positive": {
+      "precision": 0.9907407407407407,
+      "recall": 0.9145299145299145,
+      "f1": 0.951111111111111
+    }
+  },
+  "predictions": [
+    {
+      "text": "Принтер весит около килограмма.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Чайник потеряли при перевозке, поддержка игнорирует.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Зонт находится в пункте выдачи.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Пылесос работает без нареканий, покупка порадовала.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Свитер поставляется в картонной коробке.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Планшет оказался с браком, не рекомендую.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Пылесос оказался гораздо лучше, чем ожидалось.",
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "text": "Планшет сильно повреждён, покупкой недоволен.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Самокат заказан через сайт.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Свитер потеряли при перевозке, поддержка игнорирует.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Свитер доступен в двух цветах.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Принтер упаковали аккуратно, приятно удивили.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Пылесос продавец отказался заменить, отвратительный сервис.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Зонт доставили с опозданием на неделю, испортили праздник.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Зонт понравился всей семье.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Чайник оформлен как отдельный заказ.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Свитер весит около килограмма.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Рюкзак обошёлся дороже обещанного, неприятный сюрприз.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Пылесос забрал после работы.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Свитер получил в подарок, очень доволен.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Принтер превосходный, никаких претензий.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Светильник понравился всей семье.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Термос заказан через сайт.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Зонт оформлен как отдельный заказ.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Светильник заменили быстро и без лишних вопросов, большое спасибо.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Принтер поставляется в картонной коробке.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Термос работает без нареканий, покупка порадовала.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Зонт сильно повреждён, покупкой недоволен.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Самокат идеально подошёл, спасибо команде.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Свитер понравился всей семье.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Пылесос привезли раньше срока, благодарю.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Зонт забрал после работы.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Чайник сделан добротно, рад покупке.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Самокат упаковали аккуратно, приятно удивили.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Пылесос не соответствует описанию, пожалел о заказе.",
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Чайник заказан через сайт.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Самокат сделан добротно, рад покупке.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Термос поставляется в картонной коробке.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Принтер оказался гораздо лучше, чем ожидалось.",
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "text": "Рюкзак идеально подошёл, спасибо команде.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Планшет ужасный, больше здесь не покупаю.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Рюкзак превосходный, никаких претензий.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Планшет забрал после работы.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Пылесос сделан добротно, рад покупке.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Светильник получил в подарок, очень доволен.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Чайник полностью устроил, куплю здесь снова.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Самокат сильно повреждён, покупкой недоволен.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Чайник заменили быстро и без лишних вопросов, большое спасибо.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Чайник пришёл сломанным, ужасное качество.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Зонт заменили быстро и без лишних вопросов, большое спасибо.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Самокат указан в накладной.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Огромное спасибо за оперативность!",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Номер отправления указан в письме.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Зонт сделан добротно, рад покупке.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Рюкзак весит около килограмма.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Зонт добавлен в корзину.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Пылесос оплачен банковской картой.",
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "text": "Светильник так и не доставили, деньги не возвращают.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Принтер оплачен банковской картой.",
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "text": "Термос отличный, рекомендую магазин.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Планшет оплачен банковской картой.",
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "text": "Самокат получил в подарок, очень доволен.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Пылесос ужасный, больше здесь не покупаю.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Светильник забрал после работы.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Пылесос совсем не понравился, зря потратил деньги.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Рюкзак совсем не понравился, зря потратил деньги.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Самокат оказался гораздо лучше, чем ожидалось.",
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "text": "Пылесос заменили быстро и без лишних вопросов, большое спасибо.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Светильник привезли раньше срока, благодарю.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Рюкзак сильно повреждён, покупкой недоволен.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Планшет отличный, рекомендую магазин.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Чайник доставили с опозданием на неделю, испортили праздник.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Светильник оказался с браком, не рекомендую.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Принтер обошёлся дороже обещанного, неприятный сюрприз.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Пылесос полностью устроил, куплю здесь снова.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Термос оказался с браком, не рекомендую.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Зонт оказался гораздо лучше, чем ожидалось.",
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "text": "Планшет находится в пункте выдачи.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Светильник заказан через сайт.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Светильник сильно повреждён, покупкой недоволен.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Планшет указан в накладной.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Свитер обошёлся дороже обещанного, неприятный сюрприз.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Зонт доступен в двух цветах.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Рюкзак оформлен как отдельный заказ.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Свитер работает без нареканий, покупка порадовала.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Пылесос весит около килограмма.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Принтер добавлен в корзину.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Пылесос понравился всей семье.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Рюкзак упаковали аккуратно, приятно удивили.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Принтер пришёл сломанным, ужасное качество.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Чайник оказался с браком, не рекомендую.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Самокат обошёлся дороже обещанного, неприятный сюрприз.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Планшет перестал работать через день, разочарован.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Зонт весит около килограмма.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Рюкзак заказан через сайт.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Рюкзак оказался гораздо лучше, чем ожидалось.",
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "text": "Светильник совсем не понравился, зря потратил деньги.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Свитер оформлен как отдельный заказ.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Термос так и не доставили, деньги не возвращают.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Зонт потеряли при перевозке, поддержка игнорирует.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Зонт получил в подарок, очень доволен.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Свитер ужасный, больше здесь не покупаю.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Пылесос упаковали аккуратно, приятно удивили.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Рюкзак так и не доставили, деньги не возвращают.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Самокат совсем не понравился, зря потратил деньги.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Зонт отличный, рекомендую магазин.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Пылесос так и не доставили, деньги не возвращают.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Рюкзак оказался с браком, не рекомендую.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Планшет весит около килограмма.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Свитер забрал после работы.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Свитер находится на складе.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Зонт полностью устроил, куплю здесь снова.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Планшет доступен в двух цветах.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Светильник упаковали аккуратно, приятно удивили.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Рюкзак привезли раньше срока, благодарю.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Зонт привезли раньше срока, благодарю.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Термос оказался гораздо лучше, чем ожидалось.",
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "text": "Свитер упаковали аккуратно, приятно удивили.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Свитер сделан добротно, рад покупке.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Принтер указан в накладной.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Пылесос получил сегодня в 14 часов.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Свитер заказан через сайт.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Зонт не соответствует описанию, пожалел о заказе.",
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Самокат продавец отказался заменить, отвратительный сервис.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Спасибо, что оставили меня без заказа.",
+      "true": "negative",
+      "predicted": "positive"
+    },
+    {
+      "text": "Принтер привезли раньше срока, благодарю.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Зонт заказан через сайт.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Чайник совсем не понравился, зря потратил деньги.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Чайник идеально подошёл, спасибо команде.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Свитер оказался с браком, не рекомендую.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Самокат доставили с опозданием на неделю, испортили праздник.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Чайник указан в накладной.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Самокат пришёл сломанным, ужасное качество.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Зонт указан в накладной.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Термос оформлен как отдельный заказ.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Термос превосходный, никаких претензий.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Благодарю за бережную упаковку!",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Термос упаковали аккуратно, приятно удивили.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Чайник обошёлся дороже обещанного, неприятный сюрприз.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Светильник доступен в двух цветах.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Самокат так и не доставили, деньги не возвращают.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Зонт так и не доставили, деньги не возвращают.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Планшет так и не доставили, деньги не возвращают.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Светильник оформлен как отдельный заказ.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Термос доставили с опозданием на неделю, испортили праздник.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Светильник полностью устроил, куплю здесь снова.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Светильник весит около килограмма.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Зонт пришёл сломанным, ужасное качество.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Светильник находится на складе.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Планшет заказан через сайт.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Пылесос заказан через сайт.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Рюкзак забрал после работы.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Свитер перестал работать через день, разочарован.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Пылесос доступен в двух цветах.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Свитер добавлен в корзину.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Принтер находится на складе.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Пылесос оказался с браком, не рекомендую.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Принтер оформлен как отдельный заказ.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Рюкзак заменили быстро и без лишних вопросов, большое спасибо.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Светильник находится в пункте выдачи.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Зонт получил сегодня в 14 часов.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Принтер не соответствует описанию, пожалел о заказе.",
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Термос оплачен банковской картой.",
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "text": "Самокат поставляется в картонной коробке.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Свитер привезли раньше срока, благодарю.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Зонт упаковали аккуратно, приятно удивили.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Планшет оказался гораздо лучше, чем ожидалось.",
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "text": "Чайник отличный, рекомендую магазин.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Зонт обошёлся дороже обещанного, неприятный сюрприз.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Рюкзак работает без нареканий, покупка порадовала.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Пылесос указан в накладной.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Чайник оказался гораздо лучше, чем ожидалось.",
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "text": "Самокат понравился всей семье.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Рюкзак доставили с опозданием на неделю, испортили праздник.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Рюкзак получил сегодня в 14 часов.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Зонт перестал работать через день, разочарован.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Термос сделан добротно, рад покупке.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Принтер полностью устроил, куплю здесь снова.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Принтер понравился всей семье.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Ни заказа, ни возврата средств.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Самокат добавлен в корзину.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Чайник понравился всей семье.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Планшет привезли раньше срока, благодарю.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Планшет добавлен в корзину.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Принтер так и не доставили, деньги не возвращают.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Термос находится в пункте выдачи.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Зонт превосходный, никаких претензий.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Пылесос обошёлся дороже обещанного, неприятный сюрприз.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Пылесос перестал работать через день, разочарован.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Пылесос добавлен в корзину.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Термос весит около килограмма.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Рюкзак продавец отказался заменить, отвратительный сервис.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Термос указан в накладной.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Светильник сделан добротно, рад покупке.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Принтер продавец отказался заменить, отвратительный сервис.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Принтер заказан через сайт.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Свитер не соответствует описанию, пожалел о заказе.",
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Принтер оказался с браком, не рекомендую.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Пылесос сильно повреждён, покупкой недоволен.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Принтер потеряли при перевозке, поддержка игнорирует.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Чайник поставляется в картонной коробке.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Принтер отличный, рекомендую магазин.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Свитер указан в накладной.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Чайник находится на складе.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Планшет пришёл сломанным, ужасное качество.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Светильник не соответствует описанию, пожалел о заказе.",
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Зонт ужасный, больше здесь не покупаю.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Светильник превосходный, никаких претензий.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Принтер совсем не понравился, зря потратил деньги.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Термос добавлен в корзину.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Рюкзак не соответствует описанию, пожалел о заказе.",
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Чайник упаковали аккуратно, приятно удивили.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Светильник продавец отказался заменить, отвратительный сервис.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Самокат работает без нареканий, покупка порадовала.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Свитер продавец отказался заменить, отвратительный сервис.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Свитер идеально подошёл, спасибо команде.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Свитер доставили с опозданием на неделю, испортили праздник.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Свитер отличный, рекомендую магазин.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Свитер превосходный, никаких претензий.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Принтер доставили с опозданием на неделю, испортили праздник.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Зонт продавец отказался заменить, отвратительный сервис.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Самокат превосходный, никаких претензий.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Принтер сильно повреждён, покупкой недоволен.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Пылесос превосходный, никаких претензий.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Самокат потеряли при перевозке, поддержка игнорирует.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Самокат ужасный, больше здесь не покупаю.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Термос потеряли при перевозке, поддержка игнорирует.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Свитер полностью устроил, куплю здесь снова.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Светильник указан в накладной.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Чайник превосходный, никаких претензий.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Чайник перестал работать через день, разочарован.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Светильник идеально подошёл, спасибо команде.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Рюкзак потеряли при перевозке, поддержка игнорирует.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Чайник так и не доставили, деньги не возвращают.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Термос находится на складе.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Самокат заменили быстро и без лишних вопросов, большое спасибо.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Самокат доступен в двух цветах.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Чайник забрал после работы.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Свитер оказался гораздо лучше, чем ожидалось.",
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "text": "Рюкзак пришёл сломанным, ужасное качество.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Планшет оформлен как отдельный заказ.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Свитер пришёл сломанным, ужасное качество.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Принтер находится в пункте выдачи.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Свитер совсем не понравился, зря потратил деньги.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Термос сильно повреждён, покупкой недоволен.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Зонт оплачен банковской картой.",
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "text": "Пылесос поставляется в картонной коробке.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Самокат весит около килограмма.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Зонт оказался с браком, не рекомендую.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Свитер сильно повреждён, покупкой недоволен.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Чайник сильно повреждён, покупкой недоволен.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Рюкзак полностью устроил, куплю здесь снова.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Пылесос отличный, рекомендую магазин.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Принтер доступен в двух цветах.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Рюкзак ужасный, больше здесь не покупаю.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Чайник не соответствует описанию, пожалел о заказе.",
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Светильник поставляется в картонной коробке.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Термос обошёлся дороже обещанного, неприятный сюрприз.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Чайник привезли раньше срока, благодарю.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Термос получил в подарок, очень доволен.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Свитер заменили быстро и без лишних вопросов, большое спасибо.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Чайник продавец отказался заменить, отвратительный сервис.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Термос совсем не понравился, зря потратил деньги.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Самокат находится на складе.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Рюкзак отличный, рекомендую магазин.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Рюкзак находится в пункте выдачи.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Термос забрал после работы.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Планшет получил в подарок, очень доволен.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Чайник работает без нареканий, покупка порадовала.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Рюкзак перестал работать через день, разочарован.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Светильник обошёлся дороже обещанного, неприятный сюрприз.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Самокат получил сегодня в 14 часов.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Чайник доступен в двух цветах.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Пылесос получил в подарок, очень доволен.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Самокат отличный, рекомендую магазин.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Пылесос доставили с опозданием на неделю, испортили праздник.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Принтер получил в подарок, очень доволен.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Чайник находится в пункте выдачи.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Самокат оформлен как отдельный заказ.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Принтер сделан добротно, рад покупке.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Планшет заменили быстро и без лишних вопросов, большое спасибо.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Самокат оплачен банковской картой.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Зонт находится на складе.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Светильник получил сегодня в 14 часов.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Рюкзак получил в подарок, очень доволен.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Светильник оплачен банковской картой.",
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "text": "Чайник весит около килограмма.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Рюкзак оплачен банковской картой.",
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "text": "Термос пришёл сломанным, ужасное качество.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Рюкзак добавлен в корзину.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Принтер ужасный, больше здесь не покупаю.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Чайник ужасный, больше здесь не покупаю.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Принтер заменили быстро и без лишних вопросов, большое спасибо.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Светильник ужасный, больше здесь не покупаю.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Самокат находится в пункте выдачи.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Термос идеально подошёл, спасибо команде.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Свитер так и не доставили, деньги не возвращают.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Свитер получил сегодня в 14 часов.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Термос привезли раньше срока, благодарю.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Зонт работает без нареканий, покупка порадовала.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Зонт совсем не понравился, зря потратил деньги.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Принтер работает без нареканий, покупка порадовала.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Чайник получил сегодня в 14 часов.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Пылесос пришёл сломанным, ужасное качество.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Планшет потеряли при перевозке, поддержка игнорирует.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Пылесос оформлен как отдельный заказ.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Самокат привезли раньше срока, благодарю.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Термос полностью устроил, куплю здесь снова.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Светильник доставили с опозданием на неделю, испортили праздник.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Планшет поставляется в картонной коробке.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Термос понравился всей семье.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Термос ужасный, больше здесь не покупаю.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Самокат оказался с браком, не рекомендую.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Планшет полностью устроил, куплю здесь снова.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Самокат забрал после работы.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Планшет работает без нареканий, покупка порадовала.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Планшет находится на складе.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Планшет совсем не понравился, зря потратил деньги.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Светильник потеряли при перевозке, поддержка игнорирует.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Свитер оплачен банковской картой.",
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "text": "Планшет сделан добротно, рад покупке.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Пылесос потеряли при перевозке, поддержка игнорирует.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Пылесос находится на складе.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Планшет получил сегодня в 14 часов.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Рюкзак понравился всей семье.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Самокат полностью устроил, куплю здесь снова.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Светильник оказался гораздо лучше, чем ожидалось.",
+      "true": "positive",
+      "predicted": "negative"
+    },
+    {
+      "text": "Планшет доставили с опозданием на неделю, испортили праздник.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Чайник оплачен банковской картой.",
+      "true": "neutral",
+      "predicted": "negative"
+    },
+    {
+      "text": "Рюкзак доступен в двух цветах.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Термос не соответствует описанию, пожалел о заказе.",
+      "true": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Планшет понравился всей семье.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Планшет идеально подошёл, спасибо команде.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Рюкзак указан в накладной.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Термос перестал работать через день, разочарован.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Термос доступен в двух цветах.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Свитер находится в пункте выдачи.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Светильник добавлен в корзину.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Рюкзак находится на складе.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Светильник отличный, рекомендую магазин.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Принтер перестал работать через день, разочарован.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Планшет обошёлся дороже обещанного, неприятный сюрприз.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Термос продавец отказался заменить, отвратительный сервис.",
+      "true": "negative",
+      "predicted": "negative"
+    },
+    {
+      "text": "Планшет превосходный, никаких претензий.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Принтер идеально подошёл, спасибо команде.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Термос получил сегодня в 14 часов.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Светильник работает без нареканий, покупка порадовала.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Принтер получил сегодня в 14 часов.",
+      "true": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "text": "Рюкзак сделан добротно, рад покупке.",
+      "true": "positive",
+      "predicted": "positive"
+    },
+    {
+      "text": "Планшет не соответствует описанию, пожалел о заказе.",
+      "true": "negative",
+      "predicted": "neutral"
+    }
+  ]
+}
