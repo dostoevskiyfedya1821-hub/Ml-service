@@ -1,0 +1,344 @@
+127.0.0.1 - - [15/Dec/2026 15:13:56] "GET /health HTTP/1.1" 200 -
+2026-12-15 15:13:56,171 INFO /predict success
+127.0.0.1 - - [15/Dec/2026 15:13:56] "POST /predict HTTP/1.1" 200 -
+2026-12-15 15:13:56,173 INFO /predict success
+127.0.0.1 - - [15/Dec/2026 15:13:56] "POST /predict HTTP/1.1" 200 -
+2026-12-15 15:13:56,174 INFO /predict success
+127.0.0.1 - - [15/Dec/2026 15:13:56] "POST /predict HTTP/1.1" 200 -
+2026-12-15 15:13:56,175 INFO /predict success
+127.0.0.1 - - [15/Dec/2026 15:13:56] "POST /predict HTTP/1.1" 200 -
+2026-12-15 15:13:56,177 INFO /predict success
+127.0.0.1 - - [15/Dec/2026 15:13:56] "POST /predict HTTP/1.1" 200 -
+2026-12-15 15:13:56,178 INFO /predict success
+127.0.0.1 - - [15/Dec/2026 15:13:56] "POST /predict HTTP/1.1" 200 -
+2026-12-15 15:13:56,179 INFO /predict success
+127.0.0.1 - - [15/Dec/2026 15:13:56] "POST /predict HTTP/1.1" 200 -
+2026-12-15 15:13:56,181 INFO /predict_batch success
+127.0.0.1 - - [15/Dec/2026 15:13:56] "POST /predict_batch HTTP/1.1" 200 -
+2026-12-15 15:13:56,183 INFO /explain success
+127.0.0.1 - - [15/Dec/2026 15:13:56] "POST /explain HTTP/1.1" 200 -
+127.0.0.1 - - [15/Dec/2026 15:13:56] "POST /predict HTTP/1.1" 400 -
+127.0.0.1 - - [15/Dec/2026 15:13:56] "POST /predict HTTP/1.1" 400 -
+127.0.0.1 - - [15/Dec/2026 15:13:56] "POST /predict_batch HTTP/1.1" 400 -
+127.0.0.1 - - [15/Dec/2026 15:13:56] "POST /predict HTTP/1.1" 400 -
+127.0.0.1 - - [15/Dec/2026 15:13:56] "GET /not_found HTTP/1.1" 404 -
+{
+  "health": {
+    "path": "/health",
+    "status": 200,
+    "request": null,
+    "response": {
+      "status": "ok",
+      "model_path": "/mnt/data/CK_II_demo/project/artifacts/sentiment_model.json"
+    }
+  },
+  "review_1": {
+    "path": "/predict",
+    "status": 200,
+    "request": {
+      "text": "Отличный товар и быстрая доставка"
+    },
+    "response": {
+      "text": "Отличный товар и быстрая доставка",
+      "sentiment": "positive",
+      "confidence": 1.0,
+      "probabilities": {
+        "negative": 0.0,
+        "neutral": 0.0,
+        "positive": 1.0
+      },
+      "topic": "delivery"
+    }
+  },
+  "review_2": {
+    "path": "/predict",
+    "status": 200,
+    "request": {
+      "text": "Заказ получен без особых впечатлений"
+    },
+    "response": {
+      "text": "Заказ получен без особых впечатлений",
+      "sentiment": "neutral",
+      "confidence": 1.0,
+      "probabilities": {
+        "negative": 0.0,
+        "neutral": 1.0,
+        "positive": 0.0
+      },
+      "topic": "other"
+    }
+  },
+  "review_3": {
+    "path": "/predict",
+    "status": 200,
+    "request": {
+      "text": "Ужасное качество и плохой сервис"
+    },
+    "response": {
+      "text": "Ужасное качество и плохой сервис",
+      "sentiment": "negative",
+      "confidence": 1.0,
+      "probabilities": {
+        "negative": 1.0,
+        "neutral": 0.0,
+        "positive": 0.0
+      },
+      "topic": "quality"
+    }
+  },
+  "review_4": {
+    "path": "/predict",
+    "status": 200,
+    "request": {
+      "text": "Цена завышена, покупкой недоволен"
+    },
+    "response": {
+      "text": "Цена завышена, покупкой недоволен",
+      "sentiment": "negative",
+      "confidence": 1.0,
+      "probabilities": {
+        "negative": 1.0,
+        "neutral": 0.0,
+        "positive": 0.0
+      },
+      "topic": "price"
+    }
+  },
+  "review_5": {
+    "path": "/predict",
+    "status": 200,
+    "request": {
+      "text": "Менеджер общался грубо и не помог"
+    },
+    "response": {
+      "text": "Менеджер общался грубо и не помог",
+      "sentiment": "negative",
+      "confidence": 1.0,
+      "probabilities": {
+        "negative": 1.0,
+        "neutral": 0.0,
+        "positive": 0.0
+      },
+      "topic": "service"
+    }
+  },
+  "review_6": {
+    "path": "/predict",
+    "status": 200,
+    "request": {
+      "text": "Доставка плохая, но качество отличное"
+    },
+    "response": {
+      "text": "Доставка плохая, но качество отличное",
+      "sentiment": "positive",
+      "confidence": 0.9586,
+      "probabilities": {
+        "negative": 0.0384,
+        "neutral": 0.003,
+        "positive": 0.9586
+      },
+      "topic": "delivery"
+    }
+  },
+  "review_7": {
+    "path": "/predict",
+    "status": 200,
+    "request": {
+      "text": "Спасибо!"
+    },
+    "response": {
+      "text": "Спасибо!",
+      "sentiment": "negative",
+      "confidence": 0.3369,
+      "probabilities": {
+        "negative": 0.3369,
+        "neutral": 0.3329,
+        "positive": 0.3302
+      },
+      "topic": "other"
+    }
+  },
+  "batch": {
+    "path": "/predict_batch",
+    "status": 200,
+    "request": {
+      "texts": [
+        "Отличный товар и быстрая доставка",
+        "Заказ получен без особых впечатлений",
+        "Ужасное качество и плохой сервис",
+        "Цена завышена, покупкой недоволен",
+        "Менеджер общался грубо и не помог"
+      ]
+    },
+    "response": {
+      "count": 5,
+      "results": [
+        {
+          "text": "Отличный товар и быстрая доставка",
+          "sentiment": "positive",
+          "confidence": 1.0,
+          "probabilities": {
+            "negative": 0.0,
+            "neutral": 0.0,
+            "positive": 1.0
+          },
+          "topic": "delivery"
+        },
+        {
+          "text": "Заказ получен без особых впечатлений",
+          "sentiment": "neutral",
+          "confidence": 1.0,
+          "probabilities": {
+            "negative": 0.0,
+            "neutral": 1.0,
+            "positive": 0.0
+          },
+          "topic": "other"
+        },
+        {
+          "text": "Ужасное качество и плохой сервис",
+          "sentiment": "negative",
+          "confidence": 1.0,
+          "probabilities": {
+            "negative": 1.0,
+            "neutral": 0.0,
+            "positive": 0.0
+          },
+          "topic": "quality"
+        },
+        {
+          "text": "Цена завышена, покупкой недоволен",
+          "sentiment": "negative",
+          "confidence": 1.0,
+          "probabilities": {
+            "negative": 1.0,
+            "neutral": 0.0,
+            "positive": 0.0
+          },
+          "topic": "price"
+        },
+        {
+          "text": "Менеджер общался грубо и не помог",
+          "sentiment": "negative",
+          "confidence": 1.0,
+          "probabilities": {
+            "negative": 1.0,
+            "neutral": 0.0,
+            "positive": 0.0
+          },
+          "topic": "service"
+        }
+      ],
+      "summary": {
+        "sentiment_distribution": {
+          "positive": 1,
+          "neutral": 1,
+          "negative": 3
+        },
+        "sentiment_share": {
+          "positive": 0.2,
+          "neutral": 0.2,
+          "negative": 0.6
+        },
+        "topic_distribution": {
+          "delivery": 1,
+          "other": 1,
+          "quality": 1,
+          "price": 1,
+          "service": 1
+        },
+        "negative_by_topic": {
+          "quality": 1,
+          "price": 1,
+          "service": 1
+        },
+        "average_confidence": 1.0,
+        "flagged_for_support": [
+          "Ужасное качество и плохой сервис",
+          "Цена завышена, покупкой недоволен",
+          "Менеджер общался грубо и не помог"
+        ]
+      }
+    }
+  },
+  "explain": {
+    "path": "/explain",
+    "status": 200,
+    "request": {
+      "text": "Плохой сервис, поддержка не отвечает"
+    },
+    "response": {
+      "text": "Плохой сервис, поддержка не отвечает",
+      "sentiment": "negative",
+      "confidence": 1.0,
+      "keywords": [
+        {
+          "token": "не",
+          "weight": 1.6009
+        },
+        {
+          "token": "плохой",
+          "weight": 1.1002
+        },
+        {
+          "token": "отвечает",
+          "weight": 0.6947
+        },
+        {
+          "token": "сервис",
+          "weight": 0.4071
+        },
+        {
+          "token": "поддержка",
+          "weight": 0.3482
+        }
+      ]
+    }
+  },
+  "empty": {
+    "path": "/predict",
+    "status": 400,
+    "request": {
+      "text": " "
+    },
+    "response": {
+      "error": "field 'text' is required"
+    }
+  },
+  "bad_json": {
+    "path": "/predict",
+    "status": 400,
+    "request": "{",
+    "response": {
+      "error": "invalid_json"
+    }
+  },
+  "bad_batch": {
+    "path": "/predict_batch",
+    "status": 400,
+    "request": {
+      "texts": "wrong"
+    },
+    "response": {
+      "error": "field 'texts' must be a list of strings"
+    }
+  },
+  "wrong_type": {
+    "path": "/predict",
+    "status": 400,
+    "request": {
+      "text": 12
+    },
+    "response": {
+      "error": "field 'text' is required"
+    }
+  },
+  "unknown": {
+    "path": "/not_found",
+    "status": 404,
+    "request": null,
+    "response": {
+      "error": "not_found"
+    }
+  }
+}
