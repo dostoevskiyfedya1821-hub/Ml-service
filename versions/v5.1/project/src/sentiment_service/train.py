@@ -1,4 +1,5 @@
 import json
+from collections import Counter
 from .config import settings
 from .data import load_reviews,stratified_split
 from .model import NaiveBayesSentimentModel

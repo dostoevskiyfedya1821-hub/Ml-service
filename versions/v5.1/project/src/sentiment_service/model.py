@@ -10,6 +10,7 @@ def tokenize(text):
 def detect_topic(text):
     tokens=set(tokenize(text)); scores={k:len(tokens & set(v.split())) for k,v in TOPICS.items()}
     k=max(scores,key=scores.get); return k if scores[k] else 'other'
+# High-specificity Russian sentiment cues. Mixed cues are left to the ML model.
 POS_CUE = re.compile(r'\b(?:спасибо|благодар\w*|отлич\w*|прекрас\w*|великолеп\w*|замечатель\w*|супер|восторг\w*|приятн\w*|удобн\w*|порад\w*|понрав\w*|довол\w*|превосход\w*|идеаль\w*|рекоменд\w*|выгод\w*|любез\w*)\b')
 NEG_CUE = re.compile(r'\b(?:ужас\w*|кошмар\w*|отврат\w*|плох\w*|неприят\w*|недовол\w*|разочар\w*|брак\w*|сломан\w*|поврежд\w*|игнорир\w*|груб\w*|хам\w*|бесполез\w*|испорч\w*|завыш\w*|жале\w*|потерял\w*|отказал\w*)\b')
 NEG_PHRASE = re.compile(r'\bне\s+(?:(?:очень|особо|совсем)\s+)?(?:совет\w*|рекоменд\w*|понрав\w*|довол\w*|приш[её]л\w*|достав\w*|получ\w*)\b')
@@ -36,6 +37,9 @@ class NaiveBayesSentimentModel:
     def predict_proba(self,text):
         tokens=tokenize(text); scores={k:self.class_log_prior[k]+sum(self.token_log_prob[k].get(t,self.unknown_log_prob[k]) for t in tokens) for k in self.labels}
         if self.version>=2:
+            # Ignore out-of-vocabulary features, normalize for text length, then
+            # add lexical evidence only when the cues agree. Scores are heuristic,
+            # not calibrated estimates of correctness.
             tokens=[t for t in tokens if t in self.token_log_prob[self.labels[0]]]
             scores={k:self.class_log_prior[k]+5*sum(self.token_log_prob[k][t] for t in tokens)/max(1,len(tokens)) for k in self.labels}
             pos,neg=sentiment_cues(text)

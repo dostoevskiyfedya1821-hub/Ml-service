@@ -1,0 +1,10 @@
+@echo off
+setlocal
+set "RD_HOME=%~dp0"
+powershell.exe -NoProfile -Command "$ErrorActionPreference='Stop'; $src=$env:RD_HOME; $dest=Join-Path $env:LOCALAPPDATA 'ReviewDesk'; New-Item -ItemType Directory -Force -Path $dest | Out-Null; foreach($f in @('ReviewDesk.html','ReviewDesk.ico')){Copy-Item -LiteralPath (Join-Path $src $f) -Destination $dest -Force}; $browser=$null; foreach($exe in @('msedge.exe','chrome.exe','firefox.exe')){foreach($key in @('HKCU:','HKLM:')){ $rk=$key+'\SOFTWARE\Microsoft\Windows\CurrentVersion\App Paths\'+$exe; if(Test-Path -LiteralPath $rk){$p=(Get-Item -LiteralPath $rk).GetValue(''); if($p -and (Test-Path -LiteralPath $p -PathType Leaf)){$browser=$p;break}}}; if($browser){break}}; if(-not $browser){foreach($root in @($env:ProgramFiles,[Environment]::GetEnvironmentVariable('ProgramFiles(x86)'),$env:LOCALAPPDATA)){if($root){foreach($rel in @('Microsoft\Edge\Application\msedge.exe','Google\Chrome\Application\chrome.exe','Mozilla Firefox\firefox.exe')){$p=Join-Path $root $rel; if(Test-Path -LiteralPath $p -PathType Leaf){$browser=$p;break}}};if($browser){break}}}; if(-not $browser){throw 'No supported browser found. Open ReviewDesk.html from your browser using Ctrl+O.'}; $html=Join-Path $dest 'ReviewDesk.html'; $q=[char]34; $url=([Uri]::new($html)).AbsoluteUri; if([IO.Path]::GetFileName($browser) -eq 'firefox.exe'){$argsLine=$q+$url+$q}else{$argsLine='--app='+$q+$url+$q}; $desktop=[Environment]::GetFolderPath('DesktopDirectory'); $shell=New-Object -ComObject WScript.Shell; $shortcut=$shell.CreateShortcut((Join-Path $desktop 'ReviewDesk.lnk')); $shortcut.TargetPath=$browser; $shortcut.Arguments=$argsLine; $shortcut.WorkingDirectory=$dest; $shortcut.IconLocation=(Join-Path $dest 'ReviewDesk.ico')+',0'; $shortcut.Description='ReviewDesk - ML review analytics'; $shortcut.Save(); Write-Host 'ReviewDesk shortcut created.'; try{Start-Process -FilePath $browser -ArgumentList $argsLine}catch{Write-Warning 'Shortcut saved, but automatic launch failed. Open the desktop shortcut manually.'}"
+if errorlevel 1 (
+  echo Setup could not finish. Open ReviewDesk.html from your browser using Ctrl+O.
+  pause
+  exit /b 1
+)
+exit /b 0

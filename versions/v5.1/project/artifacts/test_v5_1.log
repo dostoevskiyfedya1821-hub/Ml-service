@@ -1,0 +1,55 @@
+test_batch (test_api.ApiTest.test_batch) ... 2026-12-15 18:05:41,381 INFO /predict_batch success
+127.0.0.1 - - [15/Dec/2026 18:05:41] "POST /predict_batch HTTP/1.1" 200 -
+ok
+test_empty (test_api.ApiTest.test_empty) ... 127.0.0.1 - - [15/Dec/2026 18:05:41] "POST /predict HTTP/1.1" 400 -
+ok
+test_explain (test_api.ApiTest.test_explain) ... 2026-12-15 18:05:41,383 INFO /explain success
+127.0.0.1 - - [15/Dec/2026 18:05:41] "POST /explain HTTP/1.1" 200 -
+ok
+test_gratitude (test_api.ApiTest.test_gratitude) ... 2026-12-15 18:05:41,384 INFO /predict success
+127.0.0.1 - - [15/Dec/2026 18:05:41] "POST /predict HTTP/1.1" 200 -
+2026-12-15 18:05:41,385 INFO /predict success
+127.0.0.1 - - [15/Dec/2026 18:05:41] "POST /predict HTTP/1.1" 200 -
+2026-12-15 18:05:41,386 INFO /predict success
+127.0.0.1 - - [15/Dec/2026 18:05:41] "POST /predict HTTP/1.1" 200 -
+2026-12-15 18:05:41,387 INFO /predict success
+127.0.0.1 - - [15/Dec/2026 18:05:41] "POST /predict HTTP/1.1" 200 -
+ok
+test_gratitude_explanation (test_api.ApiTest.test_gratitude_explanation) ... 2026-12-15 18:05:41,388 INFO /explain success
+127.0.0.1 - - [15/Dec/2026 18:05:41] "POST /explain HTTP/1.1" 200 -
+ok
+test_gratitude_in_negative_context (test_api.ApiTest.test_gratitude_in_negative_context) ... 2026-12-15 18:05:41,389 INFO /predict success
+127.0.0.1 - - [15/Dec/2026 18:05:41] "POST /predict HTTP/1.1" 200 -
+2026-12-15 18:05:41,389 INFO /predict success
+127.0.0.1 - - [15/Dec/2026 18:05:41] "POST /predict HTTP/1.1" 200 -
+2026-12-15 18:05:41,390 INFO /predict success
+127.0.0.1 - - [15/Dec/2026 18:05:41] "POST /predict HTTP/1.1" 200 -
+ok
+test_health (test_api.ApiTest.test_health) ... 127.0.0.1 - - [15/Dec/2026 18:05:41] "GET /health HTTP/1.1" 200 -
+ok
+test_invalid_batch (test_api.ApiTest.test_invalid_batch) ... 127.0.0.1 - - [15/Dec/2026 18:05:41] "POST /predict_batch HTTP/1.1" 400 -
+ok
+test_invalid_json (test_api.ApiTest.test_invalid_json) ... 127.0.0.1 - - [15/Dec/2026 18:05:41] "POST /predict HTTP/1.1" 400 -
+ok
+test_negative (test_api.ApiTest.test_negative) ... 2026-12-15 18:05:41,393 INFO /predict success
+127.0.0.1 - - [15/Dec/2026 18:05:41] "POST /predict HTTP/1.1" 200 -
+ok
+test_neutral (test_api.ApiTest.test_neutral) ... 2026-12-15 18:05:41,394 INFO /predict success
+127.0.0.1 - - [15/Dec/2026 18:05:41] "POST /predict HTTP/1.1" 200 -
+ok
+test_not_found (test_api.ApiTest.test_not_found) ... 127.0.0.1 - - [15/Dec/2026 18:05:41] "GET /nope HTTP/1.1" 404 -
+ok
+test_positive (test_api.ApiTest.test_positive) ... 2026-12-15 18:05:41,395 INFO /predict success
+127.0.0.1 - - [15/Dec/2026 18:05:41] "POST /predict HTTP/1.1" 200 -
+ok
+test_probabilities (test_api.ApiTest.test_probabilities) ... 2026-12-15 18:05:41,396 INFO /predict success
+127.0.0.1 - - [15/Dec/2026 18:05:41] "POST /predict HTTP/1.1" 200 -
+ok
+test_topics (test_api.ApiTest.test_topics) ... ok
+test_wrong_type (test_api.ApiTest.test_wrong_type) ... 127.0.0.1 - - [15/Dec/2026 18:05:41] "POST /predict HTTP/1.1" 400 -
+ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.529s
+
+OK

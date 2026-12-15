@@ -1,0 +1,5 @@
+ReviewDesk 5.1
+10 000 synthetic training examples. Fixed gratitude cue in negative context.
+Python API: 16/16. Fixed 350-case benchmark: 324/350, accuracy 92.57%, macro F1 92.64%.
+Synthetic benchmark, not external validation.
+Chromium: 324/350, three gratitude scenarios verified, no JS exceptions. Windows shortcut untested.
