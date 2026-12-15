@@ -1,0 +1,50 @@
+2026-12-15 17:32:05,429 INFO /predict_batch success
+127.0.0.1 - - [15/Dec/2026 17:32:05] "POST /predict_batch HTTP/1.1" 200 -
+127.0.0.1 - - [15/Dec/2026 17:32:05] "POST /predict HTTP/1.1" 400 -
+2026-12-15 17:32:05,431 INFO /explain success
+127.0.0.1 - - [15/Dec/2026 17:32:05] "POST /explain HTTP/1.1" 200 -
+2026-12-15 17:32:05,432 INFO /predict success
+127.0.0.1 - - [15/Dec/2026 17:32:05] "POST /predict HTTP/1.1" 200 -
+2026-12-15 17:32:05,433 INFO /predict success
+127.0.0.1 - - [15/Dec/2026 17:32:05] "POST /predict HTTP/1.1" 200 -
+2026-12-15 17:32:05,434 INFO /predict success
+127.0.0.1 - - [15/Dec/2026 17:32:05] "POST /predict HTTP/1.1" 200 -
+2026-12-15 17:32:05,434 INFO /predict success
+127.0.0.1 - - [15/Dec/2026 17:32:05] "POST /predict HTTP/1.1" 200 -
+2026-12-15 17:32:05,435 INFO /explain success
+127.0.0.1 - - [15/Dec/2026 17:32:05] "POST /explain HTTP/1.1" 200 -
+2026-12-15 17:32:05,436 INFO /predict success
+127.0.0.1 - - [15/Dec/2026 17:32:05] "POST /predict HTTP/1.1" 200 -
+2026-12-15 17:32:05,437 INFO /predict success
+127.0.0.1 - - [15/Dec/2026 17:32:05] "POST /predict HTTP/1.1" 200 -
+2026-12-15 17:32:05,438 INFO /predict success
+127.0.0.1 - - [15/Dec/2026 17:32:05] "POST /predict HTTP/1.1" 200 -
+127.0.0.1 - - [15/Dec/2026 17:32:05] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [15/Dec/2026 17:32:05] "POST /predict_batch HTTP/1.1" 400 -
+127.0.0.1 - - [15/Dec/2026 17:32:05] "POST /predict HTTP/1.1" 400 -
+2026-12-15 17:32:05,441 INFO /predict success
+127.0.0.1 - - [15/Dec/2026 17:32:05] "POST /predict HTTP/1.1" 200 -
+2026-12-15 17:32:05,441 INFO /predict success
+127.0.0.1 - - [15/Dec/2026 17:32:05] "POST /predict HTTP/1.1" 200 -
+127.0.0.1 - - [15/Dec/2026 17:32:05] "GET /nope HTTP/1.1" 404 -
+2026-12-15 17:32:05,443 INFO /predict success
+127.0.0.1 - - [15/Dec/2026 17:32:05] "POST /predict HTTP/1.1" 200 -
+2026-12-15 17:32:05,443 INFO /predict success
+127.0.0.1 - - [15/Dec/2026 17:32:05] "POST /predict HTTP/1.1" 200 -
+127.0.0.1 - - [15/Dec/2026 17:32:05] "POST /predict HTTP/1.1" 400 -
+======================================================================
+FAIL: test_gratitude_in_negative_context (test_api.ApiTest.test_gratitude_in_negative_context) (text='Спасибо за испорченный праздник')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/ReviewDesk_5/ReviewDesk/project/tests/test_api.py", line 29, in test_gratitude_in_negative_context
+    with self.subTest(text=text): self.assertEqual(self.call('/predict',{'text':text})[1]['sentiment'],'negative')
+                                  ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'positive' != 'negative'
+- positive
++ negative
+
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.527s
+
+FAILED (failures=1)

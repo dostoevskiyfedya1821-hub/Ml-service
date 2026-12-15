@@ -1,0 +1,1390 @@
+{
+  "scope": "Public anonymized snapshot, not original byte-for-byte history",
+  "files": [
+    {
+      "path": ".devcontainer/devcontainer.json",
+      "bytes": 366,
+      "sha256": "fc9f6d12c48ba7be9642982d11dfffd51c92de5f8f47c4144e76d0044427ce79"
+    },
+    {
+      "path": ".github/workflows/ci.yml",
+      "bytes": 687,
+      "sha256": "03c7f5495bd3aefe1190b8f791d45cd1260d76d2e998989e8b9eb09b6bf08349"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 60,
+      "sha256": "0edaaac59684df3a8260adaa31e6a5ed94738c0c8ef9735e92d0d083bd73ffed"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1069,
+      "sha256": "588edad740fdf5efb37c68f726c0b7d194ca9a03d55dd4a6ed629f4b18bf71ab"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4970,
+      "sha256": "2b53c90f0fb1f7eea00f9c51627ea95adcf018b1c9eecacbdcc78a02a95e7854"
+    },
+    {
+      "path": "docs/CK_II_Презентация.pptx",
+      "bytes": 298360,
+      "sha256": "96347bbbf097fc4dfadffd2fc28c23a6b683b3a9c1aee3595a8263610fdaac69"
+    },
+    {
+      "path": "docs/ML-service_Презентация_v2.pptx",
+      "bytes": 47506,
+      "sha256": "a47336175af4cf0686064f00bcbad06bd8e6fa13d20781eb067969700bf0b77d"
+    },
+    {
+      "path": "docs/ML_service_Концепция_проекта(1).pptx",
+      "bytes": 36327,
+      "sha256": "3398d710f21c3ace34e0b7198236b054722c588fd096b19c333622d960956399"
+    },
+    {
+      "path": "docs/ML_service_Концепция_проекта.docx",
+      "bytes": 39631,
+      "sha256": "9532df710e084a598197fb4a96f5c0c101a3b47dc6851185d20ed1a5220006db"
+    },
+    {
+      "path": "docs/PUBLISH.md",
+      "bytes": 1343,
+      "sha256": "835ff2c6f52176ed8d0f3c3a622625d82948f599a80c8642bb09fa070a394167"
+    },
+    {
+      "path": "docs/VERSIONS.md",
+      "bytes": 1025,
+      "sha256": "95759b3d6b2dd30df2110df0dac5db285be35703be8014bf3e17cac80ee9e9f4"
+    },
+    {
+      "path": "docs/api-test-import.log",
+      "bytes": 2884,
+      "sha256": "a1ddde4766eebc0e64f9ed1c3408be9f17013ec2f057f10810f6a0e5e456bc7a"
+    },
+    {
+      "path": "docs/import-validation.md",
+      "bytes": 1888,
+      "sha256": "ae72db57875551a0b2cdcb4ee8e5e6dae03ae20b7f4058bc736ab2a7dda2ba91"
+    },
+    {
+      "path": "versions/v1.0/LICENSE",
+      "bytes": 1069,
+      "sha256": "588edad740fdf5efb37c68f726c0b7d194ca9a03d55dd4a6ed629f4b18bf71ab"
+    },
+    {
+      "path": "versions/v1.0/project/.env.example",
+      "bytes": 40,
+      "sha256": "81622ff5f0a31500dea526fce7aa08026408c49a1b1b8f7ce687039b087d6d2b"
+    },
+    {
+      "path": "versions/v1.0/project/Dockerfile",
+      "bytes": 189,
+      "sha256": "7c164747aec0da5b44e3d98fe3c24f2c7075602d008531eb0836790fc3394cab"
+    },
+    {
+      "path": "versions/v1.0/project/README.md",
+      "bytes": 2256,
+      "sha256": "5eb4936d8f3d948e16c238d63223f0dbed684856cb133901407fe895073604a9"
+    },
+    {
+      "path": "versions/v1.0/project/artifacts/demo_log.txt",
+      "bytes": 9436,
+      "sha256": "ebbe77bd1e21b4c7f6a143e0cca72a2076fed380ca3a2bec759f56f59b1cb897"
+    },
+    {
+      "path": "versions/v1.0/project/artifacts/demo_results.json",
+      "bytes": 7984,
+      "sha256": "3cb71e1390e8b03eb9c96fe207521a3c474ef640c3f03181010a168596cd0284"
+    },
+    {
+      "path": "versions/v1.0/project/artifacts/metrics.json",
+      "bytes": 2752,
+      "sha256": "44d89672a6f5d706113d6fbd58530dcd0adff6ad54a7746f1996d52386d398be"
+    },
+    {
+      "path": "versions/v1.0/project/artifacts/sentiment_model.json",
+      "bytes": 203066,
+      "sha256": "79cc7904d5c6d2f0b9dc4020d391866809ed89389cf8c08b8b7c46026464d481"
+    },
+    {
+      "path": "versions/v1.0/project/artifacts/test_log.txt",
+      "bytes": 1737,
+      "sha256": "48a7b4e76cd5655289d50e98abacbcb24461e753d144b2e049b4861656617779"
+    },
+    {
+      "path": "versions/v1.0/project/artifacts/train_log.txt",
+      "bytes": 2753,
+      "sha256": "c31b159b795b4a36b344b4d9f6f87c855473212d1b51fcea473c052fbfa234cb"
+    },
+    {
+      "path": "versions/v1.0/project/data/reviews.csv",
+      "bytes": 3866,
+      "sha256": "2801bd777fdcf196fedec36750fdc3993acd317552926de1515f005d7f6249a5"
+    },
+    {
+      "path": "versions/v1.0/project/demo.py",
+      "bytes": 1967,
+      "sha256": "fe4cac17bf29c8cbf8fe577d6227c3c5e85a1115d852f1a986c738cd9a10599f"
+    },
+    {
+      "path": "versions/v1.0/project/requirements.txt",
+      "bytes": 66,
+      "sha256": "08306b8e0a3e9be6ca09912a4e08d9c42be9ce705ba05639cbc1c7e40f702b3e"
+    },
+    {
+      "path": "versions/v1.0/project/src/sentiment_service/analytics.py",
+      "bytes": 911,
+      "sha256": "5399ee9b9e4b2cc4dbbd5ce299016723c41c5c0dbea07ca8628cb51ef108e74d"
+    },
+    {
+      "path": "versions/v1.0/project/src/sentiment_service/config.py",
+      "bytes": 548,
+      "sha256": "8c0f7bea08a6e0e94dc308fe43ab4c5e357fb7c2057cd9be8b54fb3bc890b035"
+    },
+    {
+      "path": "versions/v1.0/project/src/sentiment_service/data.py",
+      "bytes": 504,
+      "sha256": "90d491868808bbc5f15d5e7acb9f406a9ce7ec8779cb18dcb9f36b7132477a42"
+    },
+    {
+      "path": "versions/v1.0/project/src/sentiment_service/model.py",
+      "bytes": 2967,
+      "sha256": "e3716a4aa89e786835584211466b9d66530584bfbed5af9b95b3983013cf6878"
+    },
+    {
+      "path": "versions/v1.0/project/src/sentiment_service/service.py",
+      "bytes": 2819,
+      "sha256": "f0ddefe33192698dfda58ce03d2fe0c192f11475a9ffc3ad07eb98d1095866b0"
+    },
+    {
+      "path": "versions/v1.0/project/src/sentiment_service/train.py",
+      "bytes": 1480,
+      "sha256": "729ddaca6a6c104a82a5ef83a258fe8ab48618a3a732e19a08ab7fb54e58801f"
+    },
+    {
+      "path": "versions/v1.0/project/tests/test_api.py",
+      "bytes": 2934,
+      "sha256": "9d5e6ad620030b014055e4c14a77c2324e2f0026441052357e17ade33cf43bcc"
+    },
+    {
+      "path": "versions/v2.0/LICENSE",
+      "bytes": 1069,
+      "sha256": "588edad740fdf5efb37c68f726c0b7d194ca9a03d55dd4a6ed629f4b18bf71ab"
+    },
+    {
+      "path": "versions/v2.0/project/.env.example",
+      "bytes": 40,
+      "sha256": "81622ff5f0a31500dea526fce7aa08026408c49a1b1b8f7ce687039b087d6d2b"
+    },
+    {
+      "path": "versions/v2.0/project/Dockerfile",
+      "bytes": 189,
+      "sha256": "7c164747aec0da5b44e3d98fe3c24f2c7075602d008531eb0836790fc3394cab"
+    },
+    {
+      "path": "versions/v2.0/project/README.md",
+      "bytes": 4915,
+      "sha256": "c8a7470747ce9a209cb95da1e32df86168ed2049e36c89d67f149bac5099e930"
+    },
+    {
+      "path": "versions/v2.0/project/artifacts/demo_log.txt",
+      "bytes": 9424,
+      "sha256": "68004535c8cbe8bfc8052b14928f9a60017d903eae56885155a6d05814cd550f"
+    },
+    {
+      "path": "versions/v2.0/project/artifacts/demo_results.json",
+      "bytes": 9423,
+      "sha256": "0ccb38e319a5ebe58b6fb44fa0032f5da7bb2ee4d679a3817e9c4cf5e1ab3954"
+    },
+    {
+      "path": "versions/v2.0/project/artifacts/metrics.json",
+      "bytes": 51187,
+      "sha256": "8f47cc738b64518834db13626d78619a81522ea1f145575b49e93a2147e0889a"
+    },
+    {
+      "path": "versions/v2.0/project/artifacts/metrics_v1.json",
+      "bytes": 2752,
+      "sha256": "44d89672a6f5d706113d6fbd58530dcd0adff6ad54a7746f1996d52386d398be"
+    },
+    {
+      "path": "versions/v2.0/project/artifacts/model_v1.json",
+      "bytes": 203066,
+      "sha256": "79cc7904d5c6d2f0b9dc4020d391866809ed89389cf8c08b8b7c46026464d481"
+    },
+    {
+      "path": "versions/v2.0/project/artifacts/sentiment_model.json",
+      "bytes": 408616,
+      "sha256": "eee1f9ba2ef2f516cc3dcd8c962eb1b642941f3eb8aa58119c25c03f536157bc"
+    },
+    {
+      "path": "versions/v2.0/project/artifacts/test_log.txt",
+      "bytes": 3059,
+      "sha256": "2f715ea1e76d57febf190850e1df85014302f5ecd7030fff55a59d6dbf7e5bf3"
+    },
+    {
+      "path": "versions/v2.0/project/artifacts/train_log.txt",
+      "bytes": 51188,
+      "sha256": "bd0609f7d742d09dd9925d8272e6886c2677ba15bdbb3be3fc923eb2317c9606"
+    },
+    {
+      "path": "versions/v2.0/project/data/augmentation.csv",
+      "bytes": 4796,
+      "sha256": "c6f01bb94c493f013430441f8744ccbf907d44f592b20889773d73018a63c37d"
+    },
+    {
+      "path": "versions/v2.0/project/data/final_smoke_test.csv",
+      "bytes": 1687,
+      "sha256": "d87cb12374ef3c5b918efc1153b88da77a1c18ee9272c4777c0b8b0f8b99c029"
+    },
+    {
+      "path": "versions/v2.0/project/data/reviews.csv",
+      "bytes": 3866,
+      "sha256": "2801bd777fdcf196fedec36750fdc3993acd317552926de1515f005d7f6249a5"
+    },
+    {
+      "path": "versions/v2.0/project/data/scenario_test.csv",
+      "bytes": 2752,
+      "sha256": "6188622a341b80aa1356828e2cff767de51601aa082acd9ea52928f4f13ec772"
+    },
+    {
+      "path": "versions/v2.0/project/demo.py",
+      "bytes": 2107,
+      "sha256": "2eeff9f3273970cd33aa839508f3dd1a7d6c285888b164828004d186d4daf157"
+    },
+    {
+      "path": "versions/v2.0/project/requirements.txt",
+      "bytes": 66,
+      "sha256": "08306b8e0a3e9be6ca09912a4e08d9c42be9ce705ba05639cbc1c7e40f702b3e"
+    },
+    {
+      "path": "versions/v2.0/project/src/sentiment_service/analytics.py",
+      "bytes": 911,
+      "sha256": "5399ee9b9e4b2cc4dbbd5ce299016723c41c5c0dbea07ca8628cb51ef108e74d"
+    },
+    {
+      "path": "versions/v2.0/project/src/sentiment_service/config.py",
+      "bytes": 548,
+      "sha256": "8c0f7bea08a6e0e94dc308fe43ab4c5e357fb7c2057cd9be8b54fb3bc890b035"
+    },
+    {
+      "path": "versions/v2.0/project/src/sentiment_service/data.py",
+      "bytes": 504,
+      "sha256": "90d491868808bbc5f15d5e7acb9f406a9ce7ec8779cb18dcb9f36b7132477a42"
+    },
+    {
+      "path": "versions/v2.0/project/src/sentiment_service/model.py",
+      "bytes": 5513,
+      "sha256": "e962127f78a2e99b46011cb23a2c085e18f5d1c356890150335fd915f5534054"
+    },
+    {
+      "path": "versions/v2.0/project/src/sentiment_service/service.py",
+      "bytes": 2819,
+      "sha256": "f0ddefe33192698dfda58ce03d2fe0c192f11475a9ffc3ad07eb98d1095866b0"
+    },
+    {
+      "path": "versions/v2.0/project/src/sentiment_service/train.py",
+      "bytes": 2455,
+      "sha256": "a8941c60848c2835414fb575330774b60470d6d11a0df6162468ae86c22afa0d"
+    },
+    {
+      "path": "versions/v2.0/project/tests/test_api.py",
+      "bytes": 4081,
+      "sha256": "a7ed7523a01e77b72c4ecc9e230a1567c95bcc8f4a33a81fd3299ba647cd43c6"
+    },
+    {
+      "path": "versions/v2.0-desktop/Install-ReviewDesk.cmd",
+      "bytes": 989,
+      "sha256": "0221754fb04326852539a9e8bce4e62d7b1403605e63ae56215b10221ea79906"
+    },
+    {
+      "path": "versions/v2.0-desktop/LICENSE",
+      "bytes": 1069,
+      "sha256": "588edad740fdf5efb37c68f726c0b7d194ca9a03d55dd4a6ed629f4b18bf71ab"
+    },
+    {
+      "path": "versions/v2.0-desktop/PROJECT_README.md",
+      "bytes": 2467,
+      "sha256": "68e4058909e8fcc8fa2fb4c141e852198d53ecf51cccf0bc5b912d9ebff7fb15"
+    },
+    {
+      "path": "versions/v2.0-desktop/README_╨ù╨É╨ƒ╨ú╨í╨Ü.txt",
+      "bytes": 2932,
+      "sha256": "5c6a347aee0fbbddc767d615f0b5dda836b2786fe1430e917f31887ba12c885c"
+    },
+    {
+      "path": "versions/v2.0-desktop/ReviewDesk.html",
+      "bytes": 311974,
+      "sha256": "840d0a453ec4ba03327a63c562cd68c1718c8fff706d917a2fe15cdc5ad29003"
+    },
+    {
+      "path": "versions/v2.0-desktop/ReviewDesk.ico",
+      "bytes": 17175,
+      "sha256": "adfd8d22de3db4b36dc8f5679f612836c9ddcbe556964b479fe06bbc2e5b9a78"
+    },
+    {
+      "path": "versions/v2.0-desktop/TEST_REPORT.txt",
+      "bytes": 316,
+      "sha256": "5b64630f79bda5e099c6ecbb60eeea2fa399a02d9db772a4f0753d7e39ae1477"
+    },
+    {
+      "path": "versions/v2.0-desktop/project/.env.example",
+      "bytes": 40,
+      "sha256": "81622ff5f0a31500dea526fce7aa08026408c49a1b1b8f7ce687039b087d6d2b"
+    },
+    {
+      "path": "versions/v2.0-desktop/project/Dockerfile",
+      "bytes": 189,
+      "sha256": "7c164747aec0da5b44e3d98fe3c24f2c7075602d008531eb0836790fc3394cab"
+    },
+    {
+      "path": "versions/v2.0-desktop/project/README.md",
+      "bytes": 4915,
+      "sha256": "c8a7470747ce9a209cb95da1e32df86168ed2049e36c89d67f149bac5099e930"
+    },
+    {
+      "path": "versions/v2.0-desktop/project/artifacts/demo_log.txt",
+      "bytes": 9424,
+      "sha256": "68004535c8cbe8bfc8052b14928f9a60017d903eae56885155a6d05814cd550f"
+    },
+    {
+      "path": "versions/v2.0-desktop/project/artifacts/demo_results.json",
+      "bytes": 9423,
+      "sha256": "0ccb38e319a5ebe58b6fb44fa0032f5da7bb2ee4d679a3817e9c4cf5e1ab3954"
+    },
+    {
+      "path": "versions/v2.0-desktop/project/artifacts/metrics.json",
+      "bytes": 51187,
+      "sha256": "8f47cc738b64518834db13626d78619a81522ea1f145575b49e93a2147e0889a"
+    },
+    {
+      "path": "versions/v2.0-desktop/project/artifacts/metrics_v1.json",
+      "bytes": 2752,
+      "sha256": "44d89672a6f5d706113d6fbd58530dcd0adff6ad54a7746f1996d52386d398be"
+    },
+    {
+      "path": "versions/v2.0-desktop/project/artifacts/model_v1.json",
+      "bytes": 203066,
+      "sha256": "79cc7904d5c6d2f0b9dc4020d391866809ed89389cf8c08b8b7c46026464d481"
+    },
+    {
+      "path": "versions/v2.0-desktop/project/artifacts/sentiment_model.json",
+      "bytes": 408616,
+      "sha256": "eee1f9ba2ef2f516cc3dcd8c962eb1b642941f3eb8aa58119c25c03f536157bc"
+    },
+    {
+      "path": "versions/v2.0-desktop/project/artifacts/test_log.txt",
+      "bytes": 3059,
+      "sha256": "2f715ea1e76d57febf190850e1df85014302f5ecd7030fff55a59d6dbf7e5bf3"
+    },
+    {
+      "path": "versions/v2.0-desktop/project/artifacts/train_log.txt",
+      "bytes": 51188,
+      "sha256": "bd0609f7d742d09dd9925d8272e6886c2677ba15bdbb3be3fc923eb2317c9606"
+    },
+    {
+      "path": "versions/v2.0-desktop/project/data/augmentation.csv",
+      "bytes": 4796,
+      "sha256": "c6f01bb94c493f013430441f8744ccbf907d44f592b20889773d73018a63c37d"
+    },
+    {
+      "path": "versions/v2.0-desktop/project/data/final_smoke_test.csv",
+      "bytes": 1687,
+      "sha256": "d87cb12374ef3c5b918efc1153b88da77a1c18ee9272c4777c0b8b0f8b99c029"
+    },
+    {
+      "path": "versions/v2.0-desktop/project/data/reviews.csv",
+      "bytes": 3866,
+      "sha256": "2801bd777fdcf196fedec36750fdc3993acd317552926de1515f005d7f6249a5"
+    },
+    {
+      "path": "versions/v2.0-desktop/project/data/scenario_test.csv",
+      "bytes": 2752,
+      "sha256": "6188622a341b80aa1356828e2cff767de51601aa082acd9ea52928f4f13ec772"
+    },
+    {
+      "path": "versions/v2.0-desktop/project/demo.py",
+      "bytes": 2107,
+      "sha256": "2eeff9f3273970cd33aa839508f3dd1a7d6c285888b164828004d186d4daf157"
+    },
+    {
+      "path": "versions/v2.0-desktop/project/requirements.txt",
+      "bytes": 66,
+      "sha256": "08306b8e0a3e9be6ca09912a4e08d9c42be9ce705ba05639cbc1c7e40f702b3e"
+    },
+    {
+      "path": "versions/v2.0-desktop/project/src/sentiment_service/analytics.py",
+      "bytes": 911,
+      "sha256": "5399ee9b9e4b2cc4dbbd5ce299016723c41c5c0dbea07ca8628cb51ef108e74d"
+    },
+    {
+      "path": "versions/v2.0-desktop/project/src/sentiment_service/config.py",
+      "bytes": 548,
+      "sha256": "8c0f7bea08a6e0e94dc308fe43ab4c5e357fb7c2057cd9be8b54fb3bc890b035"
+    },
+    {
+      "path": "versions/v2.0-desktop/project/src/sentiment_service/data.py",
+      "bytes": 504,
+      "sha256": "90d491868808bbc5f15d5e7acb9f406a9ce7ec8779cb18dcb9f36b7132477a42"
+    },
+    {
+      "path": "versions/v2.0-desktop/project/src/sentiment_service/model.py",
+      "bytes": 5513,
+      "sha256": "e962127f78a2e99b46011cb23a2c085e18f5d1c356890150335fd915f5534054"
+    },
+    {
+      "path": "versions/v2.0-desktop/project/src/sentiment_service/service.py",
+      "bytes": 2819,
+      "sha256": "f0ddefe33192698dfda58ce03d2fe0c192f11475a9ffc3ad07eb98d1095866b0"
+    },
+    {
+      "path": "versions/v2.0-desktop/project/src/sentiment_service/train.py",
+      "bytes": 2455,
+      "sha256": "a8941c60848c2835414fb575330774b60470d6d11a0df6162468ae86c22afa0d"
+    },
+    {
+      "path": "versions/v2.0-desktop/project/tests/test_api.py",
+      "bytes": 4081,
+      "sha256": "a7ed7523a01e77b72c4ecc9e230a1567c95bcc8f4a33a81fd3299ba647cd43c6"
+    },
+    {
+      "path": "versions/v2.0-desktop/sample_reviews.csv",
+      "bytes": 154,
+      "sha256": "ac53526c82bbf337120ec9548d735d05bacb48ae09d04cfb854a09b7f698e3c9"
+    },
+    {
+      "path": "versions/v2.0-desktop-fix/Install-ReviewDesk.cmd",
+      "bytes": 2181,
+      "sha256": "a16f1fbb308a06f3e1a37df1c158bbfa849c0cd07a9269aa58e3e03e900d25db"
+    },
+    {
+      "path": "versions/v2.0-desktop-fix/LICENSE",
+      "bytes": 1069,
+      "sha256": "588edad740fdf5efb37c68f726c0b7d194ca9a03d55dd4a6ed629f4b18bf71ab"
+    },
+    {
+      "path": "versions/v2.0-desktop-fix/PROJECT_README.md",
+      "bytes": 2467,
+      "sha256": "68e4058909e8fcc8fa2fb4c141e852198d53ecf51cccf0bc5b912d9ebff7fb15"
+    },
+    {
+      "path": "versions/v2.0-desktop-fix/README_ЗАПУСК.txt",
+      "bytes": 3272,
+      "sha256": "6ac0ac689856c9307254cd86c4b2f3ea173ea86b88bcf48f07fbae095ec8b3cc"
+    },
+    {
+      "path": "versions/v2.0-desktop-fix/ReviewDesk.html",
+      "bytes": 311974,
+      "sha256": "840d0a453ec4ba03327a63c562cd68c1718c8fff706d917a2fe15cdc5ad29003"
+    },
+    {
+      "path": "versions/v2.0-desktop-fix/ReviewDesk.ico",
+      "bytes": 17175,
+      "sha256": "adfd8d22de3db4b36dc8f5679f612836c9ddcbe556964b479fe06bbc2e5b9a78"
+    },
+    {
+      "path": "versions/v2.0-desktop-fix/TEST_REPORT.txt",
+      "bytes": 316,
+      "sha256": "5b64630f79bda5e099c6ecbb60eeea2fa399a02d9db772a4f0753d7e39ae1477"
+    },
+    {
+      "path": "versions/v2.0-desktop-fix/project/.env.example",
+      "bytes": 40,
+      "sha256": "81622ff5f0a31500dea526fce7aa08026408c49a1b1b8f7ce687039b087d6d2b"
+    },
+    {
+      "path": "versions/v2.0-desktop-fix/project/Dockerfile",
+      "bytes": 189,
+      "sha256": "7c164747aec0da5b44e3d98fe3c24f2c7075602d008531eb0836790fc3394cab"
+    },
+    {
+      "path": "versions/v2.0-desktop-fix/project/README.md",
+      "bytes": 4915,
+      "sha256": "c8a7470747ce9a209cb95da1e32df86168ed2049e36c89d67f149bac5099e930"
+    },
+    {
+      "path": "versions/v2.0-desktop-fix/project/artifacts/demo_log.txt",
+      "bytes": 9424,
+      "sha256": "68004535c8cbe8bfc8052b14928f9a60017d903eae56885155a6d05814cd550f"
+    },
+    {
+      "path": "versions/v2.0-desktop-fix/project/artifacts/demo_results.json",
+      "bytes": 9423,
+      "sha256": "0ccb38e319a5ebe58b6fb44fa0032f5da7bb2ee4d679a3817e9c4cf5e1ab3954"
+    },
+    {
+      "path": "versions/v2.0-desktop-fix/project/artifacts/metrics.json",
+      "bytes": 51187,
+      "sha256": "8f47cc738b64518834db13626d78619a81522ea1f145575b49e93a2147e0889a"
+    },
+    {
+      "path": "versions/v2.0-desktop-fix/project/artifacts/metrics_v1.json",
+      "bytes": 2752,
+      "sha256": "44d89672a6f5d706113d6fbd58530dcd0adff6ad54a7746f1996d52386d398be"
+    },
+    {
+      "path": "versions/v2.0-desktop-fix/project/artifacts/model_v1.json",
+      "bytes": 203066,
+      "sha256": "79cc7904d5c6d2f0b9dc4020d391866809ed89389cf8c08b8b7c46026464d481"
+    },
+    {
+      "path": "versions/v2.0-desktop-fix/project/artifacts/sentiment_model.json",
+      "bytes": 408616,
+      "sha256": "eee1f9ba2ef2f516cc3dcd8c962eb1b642941f3eb8aa58119c25c03f536157bc"
+    },
+    {
+      "path": "versions/v2.0-desktop-fix/project/artifacts/test_log.txt",
+      "bytes": 3059,
+      "sha256": "2f715ea1e76d57febf190850e1df85014302f5ecd7030fff55a59d6dbf7e5bf3"
+    },
+    {
+      "path": "versions/v2.0-desktop-fix/project/artifacts/train_log.txt",
+      "bytes": 51188,
+      "sha256": "bd0609f7d742d09dd9925d8272e6886c2677ba15bdbb3be3fc923eb2317c9606"
+    },
+    {
+      "path": "versions/v2.0-desktop-fix/project/data/augmentation.csv",
+      "bytes": 4796,
+      "sha256": "c6f01bb94c493f013430441f8744ccbf907d44f592b20889773d73018a63c37d"
+    },
+    {
+      "path": "versions/v2.0-desktop-fix/project/data/final_smoke_test.csv",
+      "bytes": 1687,
+      "sha256": "d87cb12374ef3c5b918efc1153b88da77a1c18ee9272c4777c0b8b0f8b99c029"
+    },
+    {
+      "path": "versions/v2.0-desktop-fix/project/data/reviews.csv",
+      "bytes": 3866,
+      "sha256": "2801bd777fdcf196fedec36750fdc3993acd317552926de1515f005d7f6249a5"
+    },
+    {
+      "path": "versions/v2.0-desktop-fix/project/data/scenario_test.csv",
+      "bytes": 2752,
+      "sha256": "6188622a341b80aa1356828e2cff767de51601aa082acd9ea52928f4f13ec772"
+    },
+    {
+      "path": "versions/v2.0-desktop-fix/project/demo.py",
+      "bytes": 2107,
+      "sha256": "2eeff9f3273970cd33aa839508f3dd1a7d6c285888b164828004d186d4daf157"
+    },
+    {
+      "path": "versions/v2.0-desktop-fix/project/requirements.txt",
+      "bytes": 66,
+      "sha256": "08306b8e0a3e9be6ca09912a4e08d9c42be9ce705ba05639cbc1c7e40f702b3e"
+    },
+    {
+      "path": "versions/v2.0-desktop-fix/project/src/sentiment_service/analytics.py",
+      "bytes": 911,
+      "sha256": "5399ee9b9e4b2cc4dbbd5ce299016723c41c5c0dbea07ca8628cb51ef108e74d"
+    },
+    {
+      "path": "versions/v2.0-desktop-fix/project/src/sentiment_service/config.py",
+      "bytes": 548,
+      "sha256": "8c0f7bea08a6e0e94dc308fe43ab4c5e357fb7c2057cd9be8b54fb3bc890b035"
+    },
+    {
+      "path": "versions/v2.0-desktop-fix/project/src/sentiment_service/data.py",
+      "bytes": 504,
+      "sha256": "90d491868808bbc5f15d5e7acb9f406a9ce7ec8779cb18dcb9f36b7132477a42"
+    },
+    {
+      "path": "versions/v2.0-desktop-fix/project/src/sentiment_service/model.py",
+      "bytes": 5513,
+      "sha256": "e962127f78a2e99b46011cb23a2c085e18f5d1c356890150335fd915f5534054"
+    },
+    {
+      "path": "versions/v2.0-desktop-fix/project/src/sentiment_service/service.py",
+      "bytes": 2819,
+      "sha256": "f0ddefe33192698dfda58ce03d2fe0c192f11475a9ffc3ad07eb98d1095866b0"
+    },
+    {
+      "path": "versions/v2.0-desktop-fix/project/src/sentiment_service/train.py",
+      "bytes": 2455,
+      "sha256": "a8941c60848c2835414fb575330774b60470d6d11a0df6162468ae86c22afa0d"
+    },
+    {
+      "path": "versions/v2.0-desktop-fix/project/tests/test_api.py",
+      "bytes": 4081,
+      "sha256": "a7ed7523a01e77b72c4ecc9e230a1567c95bcc8f4a33a81fd3299ba647cd43c6"
+    },
+    {
+      "path": "versions/v2.0-desktop-fix/sample_reviews.csv",
+      "bytes": 154,
+      "sha256": "ac53526c82bbf337120ec9548d735d05bacb48ae09d04cfb854a09b7f698e3c9"
+    },
+    {
+      "path": "versions/v3.0/Install-ReviewDesk.cmd",
+      "bytes": 2181,
+      "sha256": "a16f1fbb308a06f3e1a37df1c158bbfa849c0cd07a9269aa58e3e03e900d25db"
+    },
+    {
+      "path": "versions/v3.0/LICENSE",
+      "bytes": 1069,
+      "sha256": "588edad740fdf5efb37c68f726c0b7d194ca9a03d55dd4a6ed629f4b18bf71ab"
+    },
+    {
+      "path": "versions/v3.0/PROJECT_README.md",
+      "bytes": 3792,
+      "sha256": "17a85086c2532ac6750a7d6b605646a7070aff1e3e081709c425505b3dd21a77"
+    },
+    {
+      "path": "versions/v3.0/README_ЗАПУСК.txt",
+      "bytes": 5807,
+      "sha256": "2c964f59ee0d536214b05ca63aaf71a400c75683ca6298e4b3f0447b37f1da18"
+    },
+    {
+      "path": "versions/v3.0/ReviewDesk.html",
+      "bytes": 377236,
+      "sha256": "daadde7975cee26bbb55cf74500a323eee018b3e99015880b2be33a31e5891c5"
+    },
+    {
+      "path": "versions/v3.0/ReviewDesk.ico",
+      "bytes": 17469,
+      "sha256": "b872034d6dcf213c24785dc971c3bb8f457971b158fe5577d9c58139b60109a7"
+    },
+    {
+      "path": "versions/v3.0/TEST_REPORT.txt",
+      "bytes": 826,
+      "sha256": "c5a9dc2a9d8ffb84f73a1761acd95ecb2fa93164c29e3e6c2426cbe10aa46e37"
+    },
+    {
+      "path": "versions/v3.0/project/.env.example",
+      "bytes": 40,
+      "sha256": "81622ff5f0a31500dea526fce7aa08026408c49a1b1b8f7ce687039b087d6d2b"
+    },
+    {
+      "path": "versions/v3.0/project/Dockerfile",
+      "bytes": 189,
+      "sha256": "7c164747aec0da5b44e3d98fe3c24f2c7075602d008531eb0836790fc3394cab"
+    },
+    {
+      "path": "versions/v3.0/project/README.md",
+      "bytes": 4915,
+      "sha256": "c8a7470747ce9a209cb95da1e32df86168ed2049e36c89d67f149bac5099e930"
+    },
+    {
+      "path": "versions/v3.0/project/artifacts/benchmark_350.json",
+      "bytes": 57303,
+      "sha256": "ef75a474007724a1249988735277133fa0a78109671a2e45b1eaee9d583c71a8"
+    },
+    {
+      "path": "versions/v3.0/project/artifacts/demo_log.txt",
+      "bytes": 9424,
+      "sha256": "68004535c8cbe8bfc8052b14928f9a60017d903eae56885155a6d05814cd550f"
+    },
+    {
+      "path": "versions/v3.0/project/artifacts/demo_results.json",
+      "bytes": 9423,
+      "sha256": "0ccb38e319a5ebe58b6fb44fa0032f5da7bb2ee4d679a3817e9c4cf5e1ab3954"
+    },
+    {
+      "path": "versions/v3.0/project/artifacts/metrics.json",
+      "bytes": 51187,
+      "sha256": "8f47cc738b64518834db13626d78619a81522ea1f145575b49e93a2147e0889a"
+    },
+    {
+      "path": "versions/v3.0/project/artifacts/metrics_v1.json",
+      "bytes": 2752,
+      "sha256": "44d89672a6f5d706113d6fbd58530dcd0adff6ad54a7746f1996d52386d398be"
+    },
+    {
+      "path": "versions/v3.0/project/artifacts/model_v1.json",
+      "bytes": 203066,
+      "sha256": "79cc7904d5c6d2f0b9dc4020d391866809ed89389cf8c08b8b7c46026464d481"
+    },
+    {
+      "path": "versions/v3.0/project/artifacts/sentiment_model.json",
+      "bytes": 408616,
+      "sha256": "eee1f9ba2ef2f516cc3dcd8c962eb1b642941f3eb8aa58119c25c03f536157bc"
+    },
+    {
+      "path": "versions/v3.0/project/artifacts/test_log.txt",
+      "bytes": 3059,
+      "sha256": "2f715ea1e76d57febf190850e1df85014302f5ecd7030fff55a59d6dbf7e5bf3"
+    },
+    {
+      "path": "versions/v3.0/project/artifacts/train_log.txt",
+      "bytes": 51188,
+      "sha256": "bd0609f7d742d09dd9925d8272e6886c2677ba15bdbb3be3fc923eb2317c9606"
+    },
+    {
+      "path": "versions/v3.0/project/benchmark.py",
+      "bytes": 666,
+      "sha256": "a22df13bd7d59f33baa5ff607bbd20eb67a74cb334076ebfa7002085365baeb7"
+    },
+    {
+      "path": "versions/v3.0/project/data/augmentation.csv",
+      "bytes": 4796,
+      "sha256": "c6f01bb94c493f013430441f8744ccbf907d44f592b20889773d73018a63c37d"
+    },
+    {
+      "path": "versions/v3.0/project/data/benchmark_350.csv",
+      "bytes": 30744,
+      "sha256": "bc3cb6bbed3952213a3492311aeba39e159d4c719c97e40e3c6c4e5c41beab75"
+    },
+    {
+      "path": "versions/v3.0/project/data/final_smoke_test.csv",
+      "bytes": 1687,
+      "sha256": "d87cb12374ef3c5b918efc1153b88da77a1c18ee9272c4777c0b8b0f8b99c029"
+    },
+    {
+      "path": "versions/v3.0/project/data/reviews.csv",
+      "bytes": 3866,
+      "sha256": "2801bd777fdcf196fedec36750fdc3993acd317552926de1515f005d7f6249a5"
+    },
+    {
+      "path": "versions/v3.0/project/data/scenario_test.csv",
+      "bytes": 2752,
+      "sha256": "6188622a341b80aa1356828e2cff767de51601aa082acd9ea52928f4f13ec772"
+    },
+    {
+      "path": "versions/v3.0/project/data/training_base_111.csv",
+      "bytes": 7817,
+      "sha256": "75b2b2a13f4c8155c041b165765751f2275f9b43cb832b3f1b132351aa46eb16"
+    },
+    {
+      "path": "versions/v3.0/project/demo.py",
+      "bytes": 2107,
+      "sha256": "2eeff9f3273970cd33aa839508f3dd1a7d6c285888b164828004d186d4daf157"
+    },
+    {
+      "path": "versions/v3.0/project/requirements.txt",
+      "bytes": 66,
+      "sha256": "08306b8e0a3e9be6ca09912a4e08d9c42be9ce705ba05639cbc1c7e40f702b3e"
+    },
+    {
+      "path": "versions/v3.0/project/src/sentiment_service/analytics.py",
+      "bytes": 911,
+      "sha256": "5399ee9b9e4b2cc4dbbd5ce299016723c41c5c0dbea07ca8628cb51ef108e74d"
+    },
+    {
+      "path": "versions/v3.0/project/src/sentiment_service/config.py",
+      "bytes": 548,
+      "sha256": "8c0f7bea08a6e0e94dc308fe43ab4c5e357fb7c2057cd9be8b54fb3bc890b035"
+    },
+    {
+      "path": "versions/v3.0/project/src/sentiment_service/data.py",
+      "bytes": 504,
+      "sha256": "90d491868808bbc5f15d5e7acb9f406a9ce7ec8779cb18dcb9f36b7132477a42"
+    },
+    {
+      "path": "versions/v3.0/project/src/sentiment_service/model.py",
+      "bytes": 5513,
+      "sha256": "e962127f78a2e99b46011cb23a2c085e18f5d1c356890150335fd915f5534054"
+    },
+    {
+      "path": "versions/v3.0/project/src/sentiment_service/service.py",
+      "bytes": 2819,
+      "sha256": "f0ddefe33192698dfda58ce03d2fe0c192f11475a9ffc3ad07eb98d1095866b0"
+    },
+    {
+      "path": "versions/v3.0/project/src/sentiment_service/train.py",
+      "bytes": 2455,
+      "sha256": "a8941c60848c2835414fb575330774b60470d6d11a0df6162468ae86c22afa0d"
+    },
+    {
+      "path": "versions/v3.0/project/tests/test_api.py",
+      "bytes": 4081,
+      "sha256": "a7ed7523a01e77b72c4ecc9e230a1567c95bcc8f4a33a81fd3299ba647cd43c6"
+    },
+    {
+      "path": "versions/v3.0/sample_reviews.csv",
+      "bytes": 154,
+      "sha256": "ac53526c82bbf337120ec9548d735d05bacb48ae09d04cfb854a09b7f698e3c9"
+    },
+    {
+      "path": "versions/v4.0/Install-ReviewDesk.cmd",
+      "bytes": 318,
+      "sha256": "dfff1ebc7e7127faf63e00a7cfea2b34551e6d91ed1c861219a554180d83b5eb"
+    },
+    {
+      "path": "versions/v4.0/LICENSE",
+      "bytes": 1069,
+      "sha256": "588edad740fdf5efb37c68f726c0b7d194ca9a03d55dd4a6ed629f4b18bf71ab"
+    },
+    {
+      "path": "versions/v4.0/PROJECT_README.md",
+      "bytes": 3792,
+      "sha256": "17a85086c2532ac6750a7d6b605646a7070aff1e3e081709c425505b3dd21a77"
+    },
+    {
+      "path": "versions/v4.0/README_ЗАПУСК.txt",
+      "bytes": 302,
+      "sha256": "ca00e40bc3b5fb6a4e096e8ee470269634a637a96ca3d135438177ef4c2aad9a"
+    },
+    {
+      "path": "versions/v4.0/ReviewDesk.html",
+      "bytes": 2771520,
+      "sha256": "89149b7d1ecfd4205049c6a372e26ceb30970631bc43d5b3ae138bbd7e9e8a17"
+    },
+    {
+      "path": "versions/v4.0/ReviewDesk.ico",
+      "bytes": 17469,
+      "sha256": "b872034d6dcf213c24785dc971c3bb8f457971b158fe5577d9c58139b60109a7"
+    },
+    {
+      "path": "versions/v4.0/TEST_REPORT.txt",
+      "bytes": 659,
+      "sha256": "3f370e1ac22ba55f06b198b6f319c82b6c052d8b8bd6f2143d86c08cdb0e75da"
+    },
+    {
+      "path": "versions/v4.0/project/.env.example",
+      "bytes": 40,
+      "sha256": "81622ff5f0a31500dea526fce7aa08026408c49a1b1b8f7ce687039b087d6d2b"
+    },
+    {
+      "path": "versions/v4.0/project/Dockerfile",
+      "bytes": 189,
+      "sha256": "7c164747aec0da5b44e3d98fe3c24f2c7075602d008531eb0836790fc3394cab"
+    },
+    {
+      "path": "versions/v4.0/project/README.md",
+      "bytes": 4915,
+      "sha256": "c8a7470747ce9a209cb95da1e32df86168ed2049e36c89d67f149bac5099e930"
+    },
+    {
+      "path": "versions/v4.0/project/artifacts/benchmark_10k_report.json",
+      "bytes": 644,
+      "sha256": "6c0742b110c1c352f3b08931bba8eab98d06ab54f7637be155b226a3a1c4cb8b"
+    },
+    {
+      "path": "versions/v4.0/project/artifacts/benchmark_350.json",
+      "bytes": 57303,
+      "sha256": "ef75a474007724a1249988735277133fa0a78109671a2e45b1eaee9d583c71a8"
+    },
+    {
+      "path": "versions/v4.0/project/artifacts/demo_log.txt",
+      "bytes": 9424,
+      "sha256": "68004535c8cbe8bfc8052b14928f9a60017d903eae56885155a6d05814cd550f"
+    },
+    {
+      "path": "versions/v4.0/project/artifacts/demo_results.json",
+      "bytes": 9423,
+      "sha256": "0ccb38e319a5ebe58b6fb44fa0032f5da7bb2ee4d679a3817e9c4cf5e1ab3954"
+    },
+    {
+      "path": "versions/v4.0/project/artifacts/metrics.json",
+      "bytes": 51187,
+      "sha256": "8f47cc738b64518834db13626d78619a81522ea1f145575b49e93a2147e0889a"
+    },
+    {
+      "path": "versions/v4.0/project/artifacts/metrics_v1.json",
+      "bytes": 2752,
+      "sha256": "44d89672a6f5d706113d6fbd58530dcd0adff6ad54a7746f1996d52386d398be"
+    },
+    {
+      "path": "versions/v4.0/project/artifacts/model_v1.json",
+      "bytes": 203066,
+      "sha256": "79cc7904d5c6d2f0b9dc4020d391866809ed89389cf8c08b8b7c46026464d481"
+    },
+    {
+      "path": "versions/v4.0/project/artifacts/sentiment_model.json",
+      "bytes": 408616,
+      "sha256": "eee1f9ba2ef2f516cc3dcd8c962eb1b642941f3eb8aa58119c25c03f536157bc"
+    },
+    {
+      "path": "versions/v4.0/project/artifacts/sentiment_model_10k.json",
+      "bytes": 918882,
+      "sha256": "2e9be124530486ad25dcd52e106001ac76dd0ed0ed1c3fd9f8d073c338ec643c"
+    },
+    {
+      "path": "versions/v4.0/project/artifacts/test_log.txt",
+      "bytes": 3059,
+      "sha256": "2f715ea1e76d57febf190850e1df85014302f5ecd7030fff55a59d6dbf7e5bf3"
+    },
+    {
+      "path": "versions/v4.0/project/artifacts/train_log.txt",
+      "bytes": 51188,
+      "sha256": "bd0609f7d742d09dd9925d8272e6886c2677ba15bdbb3be3fc923eb2317c9606"
+    },
+    {
+      "path": "versions/v4.0/project/benchmark.py",
+      "bytes": 666,
+      "sha256": "a22df13bd7d59f33baa5ff607bbd20eb67a74cb334076ebfa7002085365baeb7"
+    },
+    {
+      "path": "versions/v4.0/project/data/augmentation.csv",
+      "bytes": 4796,
+      "sha256": "c6f01bb94c493f013430441f8744ccbf907d44f592b20889773d73018a63c37d"
+    },
+    {
+      "path": "versions/v4.0/project/data/benchmark_350.csv",
+      "bytes": 59192,
+      "sha256": "c6dc9ddb74598e7cac2c8b47df70738d287590e9b4c7222ba7aa8068774a32b8"
+    },
+    {
+      "path": "versions/v4.0/project/data/final_smoke_test.csv",
+      "bytes": 1687,
+      "sha256": "d87cb12374ef3c5b918efc1153b88da77a1c18ee9272c4777c0b8b0f8b99c029"
+    },
+    {
+      "path": "versions/v4.0/project/data/reviews.csv",
+      "bytes": 3866,
+      "sha256": "2801bd777fdcf196fedec36750fdc3993acd317552926de1515f005d7f6249a5"
+    },
+    {
+      "path": "versions/v4.0/project/data/scenario_test.csv",
+      "bytes": 2752,
+      "sha256": "6188622a341b80aa1356828e2cff767de51601aa082acd9ea52928f4f13ec772"
+    },
+    {
+      "path": "versions/v4.0/project/data/training_10k.csv",
+      "bytes": 1637581,
+      "sha256": "13aafe2800b716f7b31ce86d767543723e8066d262a67019b52d4aac8d2895d3"
+    },
+    {
+      "path": "versions/v4.0/project/data/training_base_111.csv",
+      "bytes": 7817,
+      "sha256": "75b2b2a13f4c8155c041b165765751f2275f9b43cb832b3f1b132351aa46eb16"
+    },
+    {
+      "path": "versions/v4.0/project/demo.py",
+      "bytes": 2107,
+      "sha256": "2eeff9f3273970cd33aa839508f3dd1a7d6c285888b164828004d186d4daf157"
+    },
+    {
+      "path": "versions/v4.0/project/requirements.txt",
+      "bytes": 66,
+      "sha256": "08306b8e0a3e9be6ca09912a4e08d9c42be9ce705ba05639cbc1c7e40f702b3e"
+    },
+    {
+      "path": "versions/v4.0/project/src/sentiment_service/analytics.py",
+      "bytes": 911,
+      "sha256": "5399ee9b9e4b2cc4dbbd5ce299016723c41c5c0dbea07ca8628cb51ef108e74d"
+    },
+    {
+      "path": "versions/v4.0/project/src/sentiment_service/config.py",
+      "bytes": 548,
+      "sha256": "8c0f7bea08a6e0e94dc308fe43ab4c5e357fb7c2057cd9be8b54fb3bc890b035"
+    },
+    {
+      "path": "versions/v4.0/project/src/sentiment_service/data.py",
+      "bytes": 504,
+      "sha256": "90d491868808bbc5f15d5e7acb9f406a9ce7ec8779cb18dcb9f36b7132477a42"
+    },
+    {
+      "path": "versions/v4.0/project/src/sentiment_service/model.py",
+      "bytes": 5513,
+      "sha256": "e962127f78a2e99b46011cb23a2c085e18f5d1c356890150335fd915f5534054"
+    },
+    {
+      "path": "versions/v4.0/project/src/sentiment_service/service.py",
+      "bytes": 2819,
+      "sha256": "f0ddefe33192698dfda58ce03d2fe0c192f11475a9ffc3ad07eb98d1095866b0"
+    },
+    {
+      "path": "versions/v4.0/project/src/sentiment_service/train.py",
+      "bytes": 2455,
+      "sha256": "a8941c60848c2835414fb575330774b60470d6d11a0df6162468ae86c22afa0d"
+    },
+    {
+      "path": "versions/v4.0/project/tests/test_api.py",
+      "bytes": 4081,
+      "sha256": "a7ed7523a01e77b72c4ecc9e230a1567c95bcc8f4a33a81fd3299ba647cd43c6"
+    },
+    {
+      "path": "versions/v4.0/sample_reviews.csv",
+      "bytes": 1975,
+      "sha256": "b3e769a0ed519dffc965e1c151a8133c2123bac3a092c319aeb08c210f893b98"
+    },
+    {
+      "path": "versions/v5.0/Install-ReviewDesk.cmd",
+      "bytes": 2181,
+      "sha256": "a16f1fbb308a06f3e1a37df1c158bbfa849c0cd07a9269aa58e3e03e900d25db"
+    },
+    {
+      "path": "versions/v5.0/LICENSE",
+      "bytes": 1069,
+      "sha256": "588edad740fdf5efb37c68f726c0b7d194ca9a03d55dd4a6ed629f4b18bf71ab"
+    },
+    {
+      "path": "versions/v5.0/PROJECT_README.md",
+      "bytes": 1017,
+      "sha256": "cf7908758b4ec7f3511d6a855f3621bb1a637fc3d8659cb928c72a5af3f05a51"
+    },
+    {
+      "path": "versions/v5.0/README_ЗАПУСК.txt",
+      "bytes": 647,
+      "sha256": "30a7d065b0ac570cae573812ea95d1cc67655d95e76a1a692da736e73705a546"
+    },
+    {
+      "path": "versions/v5.0/ReviewDesk.html",
+      "bytes": 2563659,
+      "sha256": "b278018073bb49f4d680bac95d71391256434a8215541fb5374ca97cf3aa4e21"
+    },
+    {
+      "path": "versions/v5.0/ReviewDesk.ico",
+      "bytes": 17469,
+      "sha256": "b872034d6dcf213c24785dc971c3bb8f457971b158fe5577d9c58139b60109a7"
+    },
+    {
+      "path": "versions/v5.0/TEST_REPORT.txt",
+      "bytes": 400,
+      "sha256": "f4a1b482c6edf301348ce4438b24c783f983fe7111969f4770fa6604b5c96ae1"
+    },
+    {
+      "path": "versions/v5.0/project/.env.example",
+      "bytes": 40,
+      "sha256": "81622ff5f0a31500dea526fce7aa08026408c49a1b1b8f7ce687039b087d6d2b"
+    },
+    {
+      "path": "versions/v5.0/project/Dockerfile",
+      "bytes": 189,
+      "sha256": "7c164747aec0da5b44e3d98fe3c24f2c7075602d008531eb0836790fc3394cab"
+    },
+    {
+      "path": "versions/v5.0/project/README.md",
+      "bytes": 4915,
+      "sha256": "c8a7470747ce9a209cb95da1e32df86168ed2049e36c89d67f149bac5099e930"
+    },
+    {
+      "path": "versions/v5.0/project/artifacts/benchmark_10000.json",
+      "bytes": 122154,
+      "sha256": "498240fcffaf1ff3ed99ac51192909c52f49b68cf90523468d031cd51798a18f"
+    },
+    {
+      "path": "versions/v5.0/project/artifacts/benchmark_350.json",
+      "bytes": 57303,
+      "sha256": "ef75a474007724a1249988735277133fa0a78109671a2e45b1eaee9d583c71a8"
+    },
+    {
+      "path": "versions/v5.0/project/artifacts/demo_log.txt",
+      "bytes": 9424,
+      "sha256": "68004535c8cbe8bfc8052b14928f9a60017d903eae56885155a6d05814cd550f"
+    },
+    {
+      "path": "versions/v5.0/project/artifacts/demo_results.json",
+      "bytes": 9423,
+      "sha256": "0ccb38e319a5ebe58b6fb44fa0032f5da7bb2ee4d679a3817e9c4cf5e1ab3954"
+    },
+    {
+      "path": "versions/v5.0/project/artifacts/metrics.json",
+      "bytes": 51187,
+      "sha256": "8f47cc738b64518834db13626d78619a81522ea1f145575b49e93a2147e0889a"
+    },
+    {
+      "path": "versions/v5.0/project/artifacts/metrics_v1.json",
+      "bytes": 2752,
+      "sha256": "44d89672a6f5d706113d6fbd58530dcd0adff6ad54a7746f1996d52386d398be"
+    },
+    {
+      "path": "versions/v5.0/project/artifacts/model_v1.json",
+      "bytes": 203066,
+      "sha256": "79cc7904d5c6d2f0b9dc4020d391866809ed89389cf8c08b8b7c46026464d481"
+    },
+    {
+      "path": "versions/v5.0/project/artifacts/sentiment_model.json",
+      "bytes": 828671,
+      "sha256": "68b89eabf59a531515a6c1fcec9503bb8ddb1b14a4b963e0077c1cba2df71a4f"
+    },
+    {
+      "path": "versions/v5.0/project/artifacts/test_log.txt",
+      "bytes": 3059,
+      "sha256": "2f715ea1e76d57febf190850e1df85014302f5ecd7030fff55a59d6dbf7e5bf3"
+    },
+    {
+      "path": "versions/v5.0/project/artifacts/train_log.txt",
+      "bytes": 51188,
+      "sha256": "bd0609f7d742d09dd9925d8272e6886c2677ba15bdbb3be3fc923eb2317c9606"
+    },
+    {
+      "path": "versions/v5.0/project/benchmark.py",
+      "bytes": 666,
+      "sha256": "a22df13bd7d59f33baa5ff607bbd20eb67a74cb334076ebfa7002085365baeb7"
+    },
+    {
+      "path": "versions/v5.0/project/data/augmentation.csv",
+      "bytes": 4796,
+      "sha256": "c6f01bb94c493f013430441f8744ccbf907d44f592b20889773d73018a63c37d"
+    },
+    {
+      "path": "versions/v5.0/project/data/benchmark_350.csv",
+      "bytes": 30741,
+      "sha256": "d57453e792601bb4930c43f9bad919d183b10e98cf5c642c3eda53d4ff4d9b16"
+    },
+    {
+      "path": "versions/v5.0/project/data/final_smoke_test.csv",
+      "bytes": 1687,
+      "sha256": "d87cb12374ef3c5b918efc1153b88da77a1c18ee9272c4777c0b8b0f8b99c029"
+    },
+    {
+      "path": "versions/v5.0/project/data/reviews.csv",
+      "bytes": 3866,
+      "sha256": "2801bd777fdcf196fedec36750fdc3993acd317552926de1515f005d7f6249a5"
+    },
+    {
+      "path": "versions/v5.0/project/data/scenario_test.csv",
+      "bytes": 2752,
+      "sha256": "6188622a341b80aa1356828e2cff767de51601aa082acd9ea52928f4f13ec772"
+    },
+    {
+      "path": "versions/v5.0/project/data/training_10000.csv",
+      "bytes": 1603298,
+      "sha256": "653c3b562e15486df93286c249e4e2b92ae3640218a076e0cad6d2148dddf06c"
+    },
+    {
+      "path": "versions/v5.0/project/data/training_base_111.csv",
+      "bytes": 7817,
+      "sha256": "75b2b2a13f4c8155c041b165765751f2275f9b43cb832b3f1b132351aa46eb16"
+    },
+    {
+      "path": "versions/v5.0/project/demo.py",
+      "bytes": 2107,
+      "sha256": "2eeff9f3273970cd33aa839508f3dd1a7d6c285888b164828004d186d4daf157"
+    },
+    {
+      "path": "versions/v5.0/project/requirements.txt",
+      "bytes": 66,
+      "sha256": "08306b8e0a3e9be6ca09912a4e08d9c42be9ce705ba05639cbc1c7e40f702b3e"
+    },
+    {
+      "path": "versions/v5.0/project/src/sentiment_service/analytics.py",
+      "bytes": 911,
+      "sha256": "5399ee9b9e4b2cc4dbbd5ce299016723c41c5c0dbea07ca8628cb51ef108e74d"
+    },
+    {
+      "path": "versions/v5.0/project/src/sentiment_service/config.py",
+      "bytes": 548,
+      "sha256": "8c0f7bea08a6e0e94dc308fe43ab4c5e357fb7c2057cd9be8b54fb3bc890b035"
+    },
+    {
+      "path": "versions/v5.0/project/src/sentiment_service/data.py",
+      "bytes": 504,
+      "sha256": "90d491868808bbc5f15d5e7acb9f406a9ce7ec8779cb18dcb9f36b7132477a42"
+    },
+    {
+      "path": "versions/v5.0/project/src/sentiment_service/model.py",
+      "bytes": 5513,
+      "sha256": "e962127f78a2e99b46011cb23a2c085e18f5d1c356890150335fd915f5534054"
+    },
+    {
+      "path": "versions/v5.0/project/src/sentiment_service/service.py",
+      "bytes": 2819,
+      "sha256": "f0ddefe33192698dfda58ce03d2fe0c192f11475a9ffc3ad07eb98d1095866b0"
+    },
+    {
+      "path": "versions/v5.0/project/src/sentiment_service/train.py",
+      "bytes": 2455,
+      "sha256": "a8941c60848c2835414fb575330774b60470d6d11a0df6162468ae86c22afa0d"
+    },
+    {
+      "path": "versions/v5.0/project/tests/test_api.py",
+      "bytes": 4081,
+      "sha256": "a7ed7523a01e77b72c4ecc9e230a1567c95bcc8f4a33a81fd3299ba647cd43c6"
+    },
+    {
+      "path": "versions/v5.0/project/train_10000.py",
+      "bytes": 531,
+      "sha256": "9bd1ae8cd1658bc3b47e9b19200ab71d1a8b7611d51a7138d8249ce9835be51a"
+    },
+    {
+      "path": "versions/v5.0/sample_reviews.csv",
+      "bytes": 154,
+      "sha256": "ac53526c82bbf337120ec9548d735d05bacb48ae09d04cfb854a09b7f698e3c9"
+    },
+    {
+      "path": "versions/v5.1/Install-ReviewDesk.cmd",
+      "bytes": 2181,
+      "sha256": "a16f1fbb308a06f3e1a37df1c158bbfa849c0cd07a9269aa58e3e03e900d25db"
+    },
+    {
+      "path": "versions/v5.1/LICENSE",
+      "bytes": 1069,
+      "sha256": "588edad740fdf5efb37c68f726c0b7d194ca9a03d55dd4a6ed629f4b18bf71ab"
+    },
+    {
+      "path": "versions/v5.1/PROJECT_README.md",
+      "bytes": 485,
+      "sha256": "07311421c8745c56d04d843d0cacbb5e24f988589e1518e91a160893c15efd7d"
+    },
+    {
+      "path": "versions/v5.1/README_ЗАПУСК.txt",
+      "bytes": 647,
+      "sha256": "30a7d065b0ac570cae573812ea95d1cc67655d95e76a1a692da736e73705a546"
+    },
+    {
+      "path": "versions/v5.1/ReviewDesk.html",
+      "bytes": 2563780,
+      "sha256": "783f8383d2e7e4c92c73d7cdfcca58f25ec0485d38eb0b509624ce9aa689e90a"
+    },
+    {
+      "path": "versions/v5.1/ReviewDesk.ico",
+      "bytes": 17469,
+      "sha256": "b872034d6dcf213c24785dc971c3bb8f457971b158fe5577d9c58139b60109a7"
+    },
+    {
+      "path": "versions/v5.1/TEST_REPORT.txt",
+      "bytes": 326,
+      "sha256": "af4ae9a0a63fc09a052c284d2822de7d6a1f1ba9571b9f4e0029a2239bfbb4a7"
+    },
+    {
+      "path": "versions/v5.1/project/.env.example",
+      "bytes": 40,
+      "sha256": "81622ff5f0a31500dea526fce7aa08026408c49a1b1b8f7ce687039b087d6d2b"
+    },
+    {
+      "path": "versions/v5.1/project/Dockerfile",
+      "bytes": 177,
+      "sha256": "df0a40aa81f8ef9d64e5cf68aa0b5f1d8f1c1de53ac0b2285104e06a4d9b07fa"
+    },
+    {
+      "path": "versions/v5.1/project/README.md",
+      "bytes": 4915,
+      "sha256": "c8a7470747ce9a209cb95da1e32df86168ed2049e36c89d67f149bac5099e930"
+    },
+    {
+      "path": "versions/v5.1/project/artifacts/benchmark_10000.json",
+      "bytes": 122154,
+      "sha256": "498240fcffaf1ff3ed99ac51192909c52f49b68cf90523468d031cd51798a18f"
+    },
+    {
+      "path": "versions/v5.1/project/artifacts/benchmark_350.json",
+      "bytes": 57303,
+      "sha256": "ef75a474007724a1249988735277133fa0a78109671a2e45b1eaee9d583c71a8"
+    },
+    {
+      "path": "versions/v5.1/project/artifacts/benchmark_v5_1.json",
+      "bytes": 515,
+      "sha256": "283528078db538b7e32dddb600f4ab63f23b90c46b8e37b05809b674ded2a4da"
+    },
+    {
+      "path": "versions/v5.1/project/artifacts/demo_log.txt",
+      "bytes": 9424,
+      "sha256": "68004535c8cbe8bfc8052b14928f9a60017d903eae56885155a6d05814cd550f"
+    },
+    {
+      "path": "versions/v5.1/project/artifacts/demo_results.json",
+      "bytes": 9423,
+      "sha256": "0ccb38e319a5ebe58b6fb44fa0032f5da7bb2ee4d679a3817e9c4cf5e1ab3954"
+    },
+    {
+      "path": "versions/v5.1/project/artifacts/metrics.json",
+      "bytes": 51187,
+      "sha256": "8f47cc738b64518834db13626d78619a81522ea1f145575b49e93a2147e0889a"
+    },
+    {
+      "path": "versions/v5.1/project/artifacts/metrics_v1.json",
+      "bytes": 2752,
+      "sha256": "44d89672a6f5d706113d6fbd58530dcd0adff6ad54a7746f1996d52386d398be"
+    },
+    {
+      "path": "versions/v5.1/project/artifacts/model_v1.json",
+      "bytes": 203066,
+      "sha256": "79cc7904d5c6d2f0b9dc4020d391866809ed89389cf8c08b8b7c46026464d481"
+    },
+    {
+      "path": "versions/v5.1/project/artifacts/sentiment_model.json",
+      "bytes": 828671,
+      "sha256": "68b89eabf59a531515a6c1fcec9503bb8ddb1b14a4b963e0077c1cba2df71a4f"
+    },
+    {
+      "path": "versions/v5.1/project/artifacts/test_log.txt",
+      "bytes": 3059,
+      "sha256": "2f715ea1e76d57febf190850e1df85014302f5ecd7030fff55a59d6dbf7e5bf3"
+    },
+    {
+      "path": "versions/v5.1/project/artifacts/test_v5_1.log",
+      "bytes": 3059,
+      "sha256": "0b4cbd4653be7a8d4022388746851b708a563ebe7f61e5a60411cb26b57a0d34"
+    },
+    {
+      "path": "versions/v5.1/project/artifacts/train_log.txt",
+      "bytes": 51188,
+      "sha256": "bd0609f7d742d09dd9925d8272e6886c2677ba15bdbb3be3fc923eb2317c9606"
+    },
+    {
+      "path": "versions/v5.1/project/benchmark.py",
+      "bytes": 666,
+      "sha256": "a22df13bd7d59f33baa5ff607bbd20eb67a74cb334076ebfa7002085365baeb7"
+    },
+    {
+      "path": "versions/v5.1/project/data/augmentation.csv",
+      "bytes": 4796,
+      "sha256": "c6f01bb94c493f013430441f8744ccbf907d44f592b20889773d73018a63c37d"
+    },
+    {
+      "path": "versions/v5.1/project/data/benchmark_350.csv",
+      "bytes": 30741,
+      "sha256": "d57453e792601bb4930c43f9bad919d183b10e98cf5c642c3eda53d4ff4d9b16"
+    },
+    {
+      "path": "versions/v5.1/project/data/final_smoke_test.csv",
+      "bytes": 1687,
+      "sha256": "d87cb12374ef3c5b918efc1153b88da77a1c18ee9272c4777c0b8b0f8b99c029"
+    },
+    {
+      "path": "versions/v5.1/project/data/reviews.csv",
+      "bytes": 3866,
+      "sha256": "2801bd777fdcf196fedec36750fdc3993acd317552926de1515f005d7f6249a5"
+    },
+    {
+      "path": "versions/v5.1/project/data/scenario_test.csv",
+      "bytes": 2752,
+      "sha256": "6188622a341b80aa1356828e2cff767de51601aa082acd9ea52928f4f13ec772"
+    },
+    {
+      "path": "versions/v5.1/project/data/training_10000.csv",
+      "bytes": 1603298,
+      "sha256": "653c3b562e15486df93286c249e4e2b92ae3640218a076e0cad6d2148dddf06c"
+    },
+    {
+      "path": "versions/v5.1/project/data/training_base_111.csv",
+      "bytes": 7817,
+      "sha256": "75b2b2a13f4c8155c041b165765751f2275f9b43cb832b3f1b132351aa46eb16"
+    },
+    {
+      "path": "versions/v5.1/project/demo.py",
+      "bytes": 2107,
+      "sha256": "2eeff9f3273970cd33aa839508f3dd1a7d6c285888b164828004d186d4daf157"
+    },
+    {
+      "path": "versions/v5.1/project/requirements.txt",
+      "bytes": 66,
+      "sha256": "08306b8e0a3e9be6ca09912a4e08d9c42be9ce705ba05639cbc1c7e40f702b3e"
+    },
+    {
+      "path": "versions/v5.1/project/src/sentiment_service/analytics.py",
+      "bytes": 911,
+      "sha256": "5399ee9b9e4b2cc4dbbd5ce299016723c41c5c0dbea07ca8628cb51ef108e74d"
+    },
+    {
+      "path": "versions/v5.1/project/src/sentiment_service/config.py",
+      "bytes": 548,
+      "sha256": "8c0f7bea08a6e0e94dc308fe43ab4c5e357fb7c2057cd9be8b54fb3bc890b035"
+    },
+    {
+      "path": "versions/v5.1/project/src/sentiment_service/data.py",
+      "bytes": 504,
+      "sha256": "90d491868808bbc5f15d5e7acb9f406a9ce7ec8779cb18dcb9f36b7132477a42"
+    },
+    {
+      "path": "versions/v5.1/project/src/sentiment_service/model.py",
+      "bytes": 5693,
+      "sha256": "b010c2762d10fd964126a6a182ce2418e299d3fe4eb65486789ae16cb122e1b4"
+    },
+    {
+      "path": "versions/v5.1/project/src/sentiment_service/service.py",
+      "bytes": 2819,
+      "sha256": "f0ddefe33192698dfda58ce03d2fe0c192f11475a9ffc3ad07eb98d1095866b0"
+    },
+    {
+      "path": "versions/v5.1/project/src/sentiment_service/train.py",
+      "bytes": 2455,
+      "sha256": "a8941c60848c2835414fb575330774b60470d6d11a0df6162468ae86c22afa0d"
+    },
+    {
+      "path": "versions/v5.1/project/tests/test_api.py",
+      "bytes": 4081,
+      "sha256": "a7ed7523a01e77b72c4ecc9e230a1567c95bcc8f4a33a81fd3299ba647cd43c6"
+    },
+    {
+      "path": "versions/v5.1/project/train_10000.py",
+      "bytes": 531,
+      "sha256": "9bd1ae8cd1658bc3b47e9b19200ab71d1a8b7611d51a7138d8249ce9835be51a"
+    },
+    {
+      "path": "versions/v5.1/sample_reviews.csv",
+      "bytes": 154,
+      "sha256": "ac53526c82bbf337120ec9548d735d05bacb48ae09d04cfb854a09b7f698e3c9"
+    }
+  ]
+}
