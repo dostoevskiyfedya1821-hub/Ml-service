@@ -1,0 +1,27 @@
+ReviewDesk 4.0
+{
+  "train_size": 10111,
+  "seed_size": 120,
+  "synthetic_added": 9991,
+  "benchmark_size": 350,
+  "accuracy": 1.0,
+  "macro_f1": 1.0,
+  "per_label": {
+    "negative": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "neutral": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "positive": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    }
+  },
+  "limitations": "Training set was expanded with synthetic authored reviews generated from templates and paraphrase variations. This is useful for demo and UI behavior but not equivalent to training on 10k real customer reviews."
+}
