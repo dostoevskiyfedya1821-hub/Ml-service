@@ -1,0 +1,1602 @@
+{
+  "dataset": {
+    "original_train_size": 36,
+    "added_synthetic_train_size": 75,
+    "train_size": 111,
+    "original_test_size": 9
+  },
+  "limitations": "All data are small and synthetic. Original and development tests were consulted during iteration; smoke set is a new authored check, not an external benchmark. Confidence is uncalibrated.",
+  "comparison": {
+    "v1": {
+      "original": {
+        "size": 9,
+        "correct": 8,
+        "accuracy": 0.8888888888888888,
+        "macro_f1": 0.8857142857142857,
+        "per_label": {
+          "negative": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "neutral": {
+            "precision": 0.75,
+            "recall": 1.0,
+            "f1": 0.8571428571428571
+          },
+          "positive": {
+            "precision": 1.0,
+            "recall": 0.6666666666666666,
+            "f1": 0.8
+          }
+        },
+        "predictions": [
+          {
+            "text": "Доставка сильно задержалась, курьер не предупредил",
+            "true": "negative",
+            "predicted": "negative"
+          },
+          {
+            "text": "Товар пришел поврежденным, качество ужасное",
+            "true": "negative",
+            "predicted": "negative"
+          },
+          {
+            "text": "Цена завышена, покупкой недоволен",
+            "true": "negative",
+            "predicted": "negative"
+          },
+          {
+            "text": "Доставка была обычная, товар нормальный",
+            "true": "neutral",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Заказ получил, особых впечатлений нет",
+            "true": "neutral",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Цена средняя, качество тоже среднее",
+            "true": "neutral",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Доставка приехала быстро, упаковка целая, товар отличный, спасибо",
+            "true": "positive",
+            "predicted": "positive"
+          },
+          {
+            "text": "Очень понравилось качество товара и вежливый сервис",
+            "true": "positive",
+            "predicted": "positive"
+          },
+          {
+            "text": "Цена приятная, заказ оформили без проблем",
+            "true": "positive",
+            "predicted": "neutral"
+          }
+        ]
+      },
+      "development_scenarios": {
+        "size": 45,
+        "correct": 20,
+        "accuracy": 0.4444444444444444,
+        "macro_f1": 0.4367063492063492,
+        "per_label": {
+          "negative": {
+            "precision": 0.5294117647058824,
+            "recall": 0.6,
+            "f1": 0.5625
+          },
+          "neutral": {
+            "precision": 0.5333333333333333,
+            "recall": 0.5333333333333333,
+            "f1": 0.5333333333333333
+          },
+          "positive": {
+            "precision": 0.23076923076923078,
+            "recall": 0.2,
+            "f1": 0.21428571428571427
+          }
+        },
+        "predictions": [
+          {
+            "text": "Благодарю!",
+            "true": "positive",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Супер!",
+            "true": "positive",
+            "predicted": "negative"
+          },
+          {
+            "text": "Прекрасное обслуживание",
+            "true": "positive",
+            "predicted": "negative"
+          },
+          {
+            "text": "Всё пришло в идеальном состоянии",
+            "true": "positive",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Мне очень понравилась покупка",
+            "true": "positive",
+            "predicted": "positive"
+          },
+          {
+            "text": "Рекомендую этот магазин друзьям",
+            "true": "positive",
+            "predicted": "positive"
+          },
+          {
+            "text": "Получил посылку раньше срока",
+            "true": "positive",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Отзывчивые сотрудники быстро ответили",
+            "true": "positive",
+            "predicted": "positive"
+          },
+          {
+            "text": "За такую стоимость просто находка",
+            "true": "positive",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Я в восторге от результата",
+            "true": "positive",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Покупка полностью оправдала ожидания",
+            "true": "positive",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Удобно и приятно покупать здесь",
+            "true": "positive",
+            "predicted": "negative"
+          },
+          {
+            "text": "Буду пользоваться вашим сервисом ещё",
+            "true": "positive",
+            "predicted": "negative"
+          },
+          {
+            "text": "Курьер был очень любезен",
+            "true": "positive",
+            "predicted": "negative"
+          },
+          {
+            "text": "Ни одной претензии к заказу",
+            "true": "positive",
+            "predicted": "negative"
+          },
+          {
+            "text": "Получено.",
+            "true": "neutral",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Пока не проверял",
+            "true": "neutral",
+            "predicted": "negative"
+          },
+          {
+            "text": "Заказал вчера вечером",
+            "true": "neutral",
+            "predicted": "positive"
+          },
+          {
+            "text": "В комплекте две детали",
+            "true": "neutral",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Курьер прибыл к десяти часам",
+            "true": "neutral",
+            "predicted": "positive"
+          },
+          {
+            "text": "Оплатил картой на сайте",
+            "true": "neutral",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Посылку забрал в пункте выдачи",
+            "true": "neutral",
+            "predicted": "positive"
+          },
+          {
+            "text": "Цвет соответствует фотографии",
+            "true": "neutral",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Обычный товар за свои деньги",
+            "true": "neutral",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Ничего особенного",
+            "true": "neutral",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Оформление заняло пять минут",
+            "true": "neutral",
+            "predicted": "positive"
+          },
+          {
+            "text": "Товар лежит в коробке",
+            "true": "neutral",
+            "predicted": "positive"
+          },
+          {
+            "text": "Не могу пока оценить качество",
+            "true": "neutral",
+            "predicted": "negative"
+          },
+          {
+            "text": "В приложении указан статус доставки",
+            "true": "neutral",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Впечатление среднее",
+            "true": "neutral",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Кошмар!",
+            "true": "negative",
+            "predicted": "negative"
+          },
+          {
+            "text": "Не советую",
+            "true": "negative",
+            "predicted": "negative"
+          },
+          {
+            "text": "Деньги списали, а заказ не пришёл",
+            "true": "negative",
+            "predicted": "negative"
+          },
+          {
+            "text": "Отвратительное отношение к покупателю",
+            "true": "negative",
+            "predicted": "positive"
+          },
+          {
+            "text": "Вместо моего заказа привезли чужой",
+            "true": "negative",
+            "predicted": "positive"
+          },
+          {
+            "text": "Сломалось в первый же день",
+            "true": "negative",
+            "predicted": "negative"
+          },
+          {
+            "text": "Сотрудники игнорируют обращения",
+            "true": "negative",
+            "predicted": "positive"
+          },
+          {
+            "text": "Жалею, что купил здесь",
+            "true": "negative",
+            "predicted": "negative"
+          },
+          {
+            "text": "Дорого и совершенно бесполезно",
+            "true": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Прислали бракованный экземпляр",
+            "true": "negative",
+            "predicted": "negative"
+          },
+          {
+            "text": "Больше сюда не вернусь",
+            "true": "negative",
+            "predicted": "negative"
+          },
+          {
+            "text": "Пришлось ждать целую неделю сверх срока",
+            "true": "negative",
+            "predicted": "positive"
+          },
+          {
+            "text": "От покупки осталось неприятное впечатление",
+            "true": "negative",
+            "predicted": "negative"
+          },
+          {
+            "text": "Продавец отказался оформить возврат",
+            "true": "negative",
+            "predicted": "positive"
+          },
+          {
+            "text": "Спасибо за испорченный праздник",
+            "true": "negative",
+            "predicted": "negative"
+          }
+        ]
+      },
+      "additional_smoke": {
+        "size": 30,
+        "correct": 14,
+        "accuracy": 0.4666666666666667,
+        "macro_f1": 0.4656084656084656,
+        "per_label": {
+          "negative": {
+            "precision": 0.45454545454545453,
+            "recall": 0.5,
+            "f1": 0.47619047619047616
+          },
+          "neutral": {
+            "precision": 0.5,
+            "recall": 0.4,
+            "f1": 0.4444444444444445
+          },
+          "positive": {
+            "precision": 0.45454545454545453,
+            "recall": 0.5,
+            "f1": 0.47619047619047616
+          }
+        },
+        "predictions": [
+          {
+            "text": "Спасибочки!",
+            "true": "positive",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Очень благодарен за заботу",
+            "true": "positive",
+            "predicted": "negative"
+          },
+          {
+            "text": "Обслужили замечательно",
+            "true": "positive",
+            "predicted": "positive"
+          },
+          {
+            "text": "Отличная покупка!",
+            "true": "positive",
+            "predicted": "positive"
+          },
+          {
+            "text": "Приятно иметь дело с этой командой",
+            "true": "positive",
+            "predicted": "negative"
+          },
+          {
+            "text": "Всё идеально подошло",
+            "true": "positive",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Осталась довольна",
+            "true": "positive",
+            "predicted": "negative"
+          },
+          {
+            "text": "Всем рекомендую",
+            "true": "positive",
+            "predicted": "positive"
+          },
+          {
+            "text": "Вещь великолепная",
+            "true": "positive",
+            "predicted": "positive"
+          },
+          {
+            "text": "С удовольствием буду заказывать",
+            "true": "positive",
+            "predicted": "positive"
+          },
+          {
+            "text": "Товар доставлен утром",
+            "true": "neutral",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Посылка весит три килограмма",
+            "true": "neutral",
+            "predicted": "negative"
+          },
+          {
+            "text": "В наборе четыре предмета",
+            "true": "neutral",
+            "predicted": "negative"
+          },
+          {
+            "text": "Заказ оформлен через сайт",
+            "true": "neutral",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Пока не открывал коробку",
+            "true": "neutral",
+            "predicted": "negative"
+          },
+          {
+            "text": "Цена примерно как в других магазинах",
+            "true": "neutral",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Покупка самая обычная",
+            "true": "neutral",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Проверю товар позже",
+            "true": "neutral",
+            "predicted": "positive"
+          },
+          {
+            "text": "Получил по указанному адресу",
+            "true": "neutral",
+            "predicted": "positive"
+          },
+          {
+            "text": "В заказе указан синий цвет",
+            "true": "neutral",
+            "predicted": "positive"
+          },
+          {
+            "text": "Не понравилось обслуживание",
+            "true": "negative",
+            "predicted": "positive"
+          },
+          {
+            "text": "Ужасный магазин",
+            "true": "negative",
+            "predicted": "positive"
+          },
+          {
+            "text": "Деньги не вернули",
+            "true": "negative",
+            "predicted": "negative"
+          },
+          {
+            "text": "Мне доставили сломанный товар",
+            "true": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Отвратительное качество",
+            "true": "negative",
+            "predicted": "positive"
+          },
+          {
+            "text": "Поддержка отказалась помогать",
+            "true": "negative",
+            "predicted": "negative"
+          },
+          {
+            "text": "Продавец грубил",
+            "true": "negative",
+            "predicted": "negative"
+          },
+          {
+            "text": "Не рекомендую покупать",
+            "true": "negative",
+            "predicted": "negative"
+          },
+          {
+            "text": "Спасибо, но качество кошмарное",
+            "true": "negative",
+            "predicted": "negative"
+          },
+          {
+            "text": "Товар совершенно бесполезен",
+            "true": "negative",
+            "predicted": "neutral"
+          }
+        ]
+      }
+    },
+    "augmented_nb": {
+      "original": {
+        "size": 9,
+        "correct": 8,
+        "accuracy": 0.8888888888888888,
+        "macro_f1": 0.8857142857142857,
+        "per_label": {
+          "negative": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "neutral": {
+            "precision": 0.75,
+            "recall": 1.0,
+            "f1": 0.8571428571428571
+          },
+          "positive": {
+            "precision": 1.0,
+            "recall": 0.6666666666666666,
+            "f1": 0.8
+          }
+        },
+        "predictions": [
+          {
+            "text": "Доставка сильно задержалась, курьер не предупредил",
+            "true": "negative",
+            "predicted": "negative"
+          },
+          {
+            "text": "Товар пришел поврежденным, качество ужасное",
+            "true": "negative",
+            "predicted": "negative"
+          },
+          {
+            "text": "Цена завышена, покупкой недоволен",
+            "true": "negative",
+            "predicted": "negative"
+          },
+          {
+            "text": "Доставка была обычная, товар нормальный",
+            "true": "neutral",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Заказ получил, особых впечатлений нет",
+            "true": "neutral",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Цена средняя, качество тоже среднее",
+            "true": "neutral",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Доставка приехала быстро, упаковка целая, товар отличный, спасибо",
+            "true": "positive",
+            "predicted": "positive"
+          },
+          {
+            "text": "Очень понравилось качество товара и вежливый сервис",
+            "true": "positive",
+            "predicted": "positive"
+          },
+          {
+            "text": "Цена приятная, заказ оформили без проблем",
+            "true": "positive",
+            "predicted": "neutral"
+          }
+        ]
+      },
+      "development_scenarios": {
+        "size": 45,
+        "correct": 39,
+        "accuracy": 0.8666666666666667,
+        "macro_f1": 0.8653846153846153,
+        "per_label": {
+          "negative": {
+            "precision": 0.8235294117647058,
+            "recall": 0.9333333333333333,
+            "f1": 0.8749999999999999
+          },
+          "neutral": {
+            "precision": 0.8235294117647058,
+            "recall": 0.9333333333333333,
+            "f1": 0.8749999999999999
+          },
+          "positive": {
+            "precision": 1.0,
+            "recall": 0.7333333333333333,
+            "f1": 0.846153846153846
+          }
+        },
+        "predictions": [
+          {
+            "text": "Благодарю!",
+            "true": "positive",
+            "predicted": "positive"
+          },
+          {
+            "text": "Супер!",
+            "true": "positive",
+            "predicted": "positive"
+          },
+          {
+            "text": "Прекрасное обслуживание",
+            "true": "positive",
+            "predicted": "positive"
+          },
+          {
+            "text": "Всё пришло в идеальном состоянии",
+            "true": "positive",
+            "predicted": "positive"
+          },
+          {
+            "text": "Мне очень понравилась покупка",
+            "true": "positive",
+            "predicted": "positive"
+          },
+          {
+            "text": "Рекомендую этот магазин друзьям",
+            "true": "positive",
+            "predicted": "positive"
+          },
+          {
+            "text": "Получил посылку раньше срока",
+            "true": "positive",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Отзывчивые сотрудники быстро ответили",
+            "true": "positive",
+            "predicted": "positive"
+          },
+          {
+            "text": "За такую стоимость просто находка",
+            "true": "positive",
+            "predicted": "positive"
+          },
+          {
+            "text": "Я в восторге от результата",
+            "true": "positive",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Покупка полностью оправдала ожидания",
+            "true": "positive",
+            "predicted": "positive"
+          },
+          {
+            "text": "Удобно и приятно покупать здесь",
+            "true": "positive",
+            "predicted": "negative"
+          },
+          {
+            "text": "Буду пользоваться вашим сервисом ещё",
+            "true": "positive",
+            "predicted": "negative"
+          },
+          {
+            "text": "Курьер был очень любезен",
+            "true": "positive",
+            "predicted": "positive"
+          },
+          {
+            "text": "Ни одной претензии к заказу",
+            "true": "positive",
+            "predicted": "positive"
+          },
+          {
+            "text": "Получено.",
+            "true": "neutral",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Пока не проверял",
+            "true": "neutral",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Заказал вчера вечером",
+            "true": "neutral",
+            "predicted": "negative"
+          },
+          {
+            "text": "В комплекте две детали",
+            "true": "neutral",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Курьер прибыл к десяти часам",
+            "true": "neutral",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Оплатил картой на сайте",
+            "true": "neutral",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Посылку забрал в пункте выдачи",
+            "true": "neutral",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Цвет соответствует фотографии",
+            "true": "neutral",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Обычный товар за свои деньги",
+            "true": "neutral",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Ничего особенного",
+            "true": "neutral",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Оформление заняло пять минут",
+            "true": "neutral",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Товар лежит в коробке",
+            "true": "neutral",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Не могу пока оценить качество",
+            "true": "neutral",
+            "predicted": "neutral"
+          },
+          {
+            "text": "В приложении указан статус доставки",
+            "true": "neutral",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Впечатление среднее",
+            "true": "neutral",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Кошмар!",
+            "true": "negative",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Не советую",
+            "true": "negative",
+            "predicted": "negative"
+          },
+          {
+            "text": "Деньги списали, а заказ не пришёл",
+            "true": "negative",
+            "predicted": "negative"
+          },
+          {
+            "text": "Отвратительное отношение к покупателю",
+            "true": "negative",
+            "predicted": "negative"
+          },
+          {
+            "text": "Вместо моего заказа привезли чужой",
+            "true": "negative",
+            "predicted": "negative"
+          },
+          {
+            "text": "Сломалось в первый же день",
+            "true": "negative",
+            "predicted": "negative"
+          },
+          {
+            "text": "Сотрудники игнорируют обращения",
+            "true": "negative",
+            "predicted": "negative"
+          },
+          {
+            "text": "Жалею, что купил здесь",
+            "true": "negative",
+            "predicted": "negative"
+          },
+          {
+            "text": "Дорого и совершенно бесполезно",
+            "true": "negative",
+            "predicted": "negative"
+          },
+          {
+            "text": "Прислали бракованный экземпляр",
+            "true": "negative",
+            "predicted": "negative"
+          },
+          {
+            "text": "Больше сюда не вернусь",
+            "true": "negative",
+            "predicted": "negative"
+          },
+          {
+            "text": "Пришлось ждать целую неделю сверх срока",
+            "true": "negative",
+            "predicted": "negative"
+          },
+          {
+            "text": "От покупки осталось неприятное впечатление",
+            "true": "negative",
+            "predicted": "negative"
+          },
+          {
+            "text": "Продавец отказался оформить возврат",
+            "true": "negative",
+            "predicted": "negative"
+          },
+          {
+            "text": "Спасибо за испорченный праздник",
+            "true": "negative",
+            "predicted": "negative"
+          }
+        ]
+      },
+      "additional_smoke": {
+        "size": 30,
+        "correct": 25,
+        "accuracy": 0.8333333333333334,
+        "macro_f1": 0.8378676158996526,
+        "per_label": {
+          "negative": {
+            "precision": 0.8888888888888888,
+            "recall": 0.8,
+            "f1": 0.8421052631578948
+          },
+          "neutral": {
+            "precision": 1.0,
+            "recall": 0.8,
+            "f1": 0.888888888888889
+          },
+          "positive": {
+            "precision": 0.6923076923076923,
+            "recall": 0.9,
+            "f1": 0.7826086956521738
+          }
+        },
+        "predictions": [
+          {
+            "text": "Спасибочки!",
+            "true": "positive",
+            "predicted": "positive"
+          },
+          {
+            "text": "Очень благодарен за заботу",
+            "true": "positive",
+            "predicted": "positive"
+          },
+          {
+            "text": "Обслужили замечательно",
+            "true": "positive",
+            "predicted": "positive"
+          },
+          {
+            "text": "Отличная покупка!",
+            "true": "positive",
+            "predicted": "positive"
+          },
+          {
+            "text": "Приятно иметь дело с этой командой",
+            "true": "positive",
+            "predicted": "negative"
+          },
+          {
+            "text": "Всё идеально подошло",
+            "true": "positive",
+            "predicted": "positive"
+          },
+          {
+            "text": "Осталась довольна",
+            "true": "positive",
+            "predicted": "positive"
+          },
+          {
+            "text": "Всем рекомендую",
+            "true": "positive",
+            "predicted": "positive"
+          },
+          {
+            "text": "Вещь великолепная",
+            "true": "positive",
+            "predicted": "positive"
+          },
+          {
+            "text": "С удовольствием буду заказывать",
+            "true": "positive",
+            "predicted": "positive"
+          },
+          {
+            "text": "Товар доставлен утром",
+            "true": "neutral",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Посылка весит три килограмма",
+            "true": "neutral",
+            "predicted": "positive"
+          },
+          {
+            "text": "В наборе четыре предмета",
+            "true": "neutral",
+            "predicted": "positive"
+          },
+          {
+            "text": "Заказ оформлен через сайт",
+            "true": "neutral",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Пока не открывал коробку",
+            "true": "neutral",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Цена примерно как в других магазинах",
+            "true": "neutral",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Покупка самая обычная",
+            "true": "neutral",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Проверю товар позже",
+            "true": "neutral",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Получил по указанному адресу",
+            "true": "neutral",
+            "predicted": "neutral"
+          },
+          {
+            "text": "В заказе указан синий цвет",
+            "true": "neutral",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Не понравилось обслуживание",
+            "true": "negative",
+            "predicted": "positive"
+          },
+          {
+            "text": "Ужасный магазин",
+            "true": "negative",
+            "predicted": "positive"
+          },
+          {
+            "text": "Деньги не вернули",
+            "true": "negative",
+            "predicted": "negative"
+          },
+          {
+            "text": "Мне доставили сломанный товар",
+            "true": "negative",
+            "predicted": "negative"
+          },
+          {
+            "text": "Отвратительное качество",
+            "true": "negative",
+            "predicted": "negative"
+          },
+          {
+            "text": "Поддержка отказалась помогать",
+            "true": "negative",
+            "predicted": "negative"
+          },
+          {
+            "text": "Продавец грубил",
+            "true": "negative",
+            "predicted": "negative"
+          },
+          {
+            "text": "Не рекомендую покупать",
+            "true": "negative",
+            "predicted": "negative"
+          },
+          {
+            "text": "Спасибо, но качество кошмарное",
+            "true": "negative",
+            "predicted": "negative"
+          },
+          {
+            "text": "Товар совершенно бесполезен",
+            "true": "negative",
+            "predicted": "negative"
+          }
+        ]
+      }
+    },
+    "v2_hybrid": {
+      "original": {
+        "size": 9,
+        "correct": 9,
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "per_label": {
+          "negative": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "neutral": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "positive": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        },
+        "predictions": [
+          {
+            "text": "Доставка сильно задержалась, курьер не предупредил",
+            "true": "negative",
+            "predicted": "negative"
+          },
+          {
+            "text": "Товар пришел поврежденным, качество ужасное",
+            "true": "negative",
+            "predicted": "negative"
+          },
+          {
+            "text": "Цена завышена, покупкой недоволен",
+            "true": "negative",
+            "predicted": "negative"
+          },
+          {
+            "text": "Доставка была обычная, товар нормальный",
+            "true": "neutral",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Заказ получил, особых впечатлений нет",
+            "true": "neutral",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Цена средняя, качество тоже среднее",
+            "true": "neutral",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Доставка приехала быстро, упаковка целая, товар отличный, спасибо",
+            "true": "positive",
+            "predicted": "positive"
+          },
+          {
+            "text": "Очень понравилось качество товара и вежливый сервис",
+            "true": "positive",
+            "predicted": "positive"
+          },
+          {
+            "text": "Цена приятная, заказ оформили без проблем",
+            "true": "positive",
+            "predicted": "positive"
+          }
+        ]
+      },
+      "development_scenarios": {
+        "size": 45,
+        "correct": 44,
+        "accuracy": 0.9777777777777777,
+        "macro_f1": 0.9777530589543938,
+        "per_label": {
+          "negative": {
+            "precision": 0.9375,
+            "recall": 1.0,
+            "f1": 0.967741935483871
+          },
+          "neutral": {
+            "precision": 1.0,
+            "recall": 0.9333333333333333,
+            "f1": 0.9655172413793104
+          },
+          "positive": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        },
+        "predictions": [
+          {
+            "text": "Благодарю!",
+            "true": "positive",
+            "predicted": "positive"
+          },
+          {
+            "text": "Супер!",
+            "true": "positive",
+            "predicted": "positive"
+          },
+          {
+            "text": "Прекрасное обслуживание",
+            "true": "positive",
+            "predicted": "positive"
+          },
+          {
+            "text": "Всё пришло в идеальном состоянии",
+            "true": "positive",
+            "predicted": "positive"
+          },
+          {
+            "text": "Мне очень понравилась покупка",
+            "true": "positive",
+            "predicted": "positive"
+          },
+          {
+            "text": "Рекомендую этот магазин друзьям",
+            "true": "positive",
+            "predicted": "positive"
+          },
+          {
+            "text": "Получил посылку раньше срока",
+            "true": "positive",
+            "predicted": "positive"
+          },
+          {
+            "text": "Отзывчивые сотрудники быстро ответили",
+            "true": "positive",
+            "predicted": "positive"
+          },
+          {
+            "text": "За такую стоимость просто находка",
+            "true": "positive",
+            "predicted": "positive"
+          },
+          {
+            "text": "Я в восторге от результата",
+            "true": "positive",
+            "predicted": "positive"
+          },
+          {
+            "text": "Покупка полностью оправдала ожидания",
+            "true": "positive",
+            "predicted": "positive"
+          },
+          {
+            "text": "Удобно и приятно покупать здесь",
+            "true": "positive",
+            "predicted": "positive"
+          },
+          {
+            "text": "Буду пользоваться вашим сервисом ещё",
+            "true": "positive",
+            "predicted": "positive"
+          },
+          {
+            "text": "Курьер был очень любезен",
+            "true": "positive",
+            "predicted": "positive"
+          },
+          {
+            "text": "Ни одной претензии к заказу",
+            "true": "positive",
+            "predicted": "positive"
+          },
+          {
+            "text": "Получено.",
+            "true": "neutral",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Пока не проверял",
+            "true": "neutral",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Заказал вчера вечером",
+            "true": "neutral",
+            "predicted": "negative"
+          },
+          {
+            "text": "В комплекте две детали",
+            "true": "neutral",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Курьер прибыл к десяти часам",
+            "true": "neutral",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Оплатил картой на сайте",
+            "true": "neutral",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Посылку забрал в пункте выдачи",
+            "true": "neutral",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Цвет соответствует фотографии",
+            "true": "neutral",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Обычный товар за свои деньги",
+            "true": "neutral",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Ничего особенного",
+            "true": "neutral",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Оформление заняло пять минут",
+            "true": "neutral",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Товар лежит в коробке",
+            "true": "neutral",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Не могу пока оценить качество",
+            "true": "neutral",
+            "predicted": "neutral"
+          },
+          {
+            "text": "В приложении указан статус доставки",
+            "true": "neutral",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Впечатление среднее",
+            "true": "neutral",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Кошмар!",
+            "true": "negative",
+            "predicted": "negative"
+          },
+          {
+            "text": "Не советую",
+            "true": "negative",
+            "predicted": "negative"
+          },
+          {
+            "text": "Деньги списали, а заказ не пришёл",
+            "true": "negative",
+            "predicted": "negative"
+          },
+          {
+            "text": "Отвратительное отношение к покупателю",
+            "true": "negative",
+            "predicted": "negative"
+          },
+          {
+            "text": "Вместо моего заказа привезли чужой",
+            "true": "negative",
+            "predicted": "negative"
+          },
+          {
+            "text": "Сломалось в первый же день",
+            "true": "negative",
+            "predicted": "negative"
+          },
+          {
+            "text": "Сотрудники игнорируют обращения",
+            "true": "negative",
+            "predicted": "negative"
+          },
+          {
+            "text": "Жалею, что купил здесь",
+            "true": "negative",
+            "predicted": "negative"
+          },
+          {
+            "text": "Дорого и совершенно бесполезно",
+            "true": "negative",
+            "predicted": "negative"
+          },
+          {
+            "text": "Прислали бракованный экземпляр",
+            "true": "negative",
+            "predicted": "negative"
+          },
+          {
+            "text": "Больше сюда не вернусь",
+            "true": "negative",
+            "predicted": "negative"
+          },
+          {
+            "text": "Пришлось ждать целую неделю сверх срока",
+            "true": "negative",
+            "predicted": "negative"
+          },
+          {
+            "text": "От покупки осталось неприятное впечатление",
+            "true": "negative",
+            "predicted": "negative"
+          },
+          {
+            "text": "Продавец отказался оформить возврат",
+            "true": "negative",
+            "predicted": "negative"
+          },
+          {
+            "text": "Спасибо за испорченный праздник",
+            "true": "negative",
+            "predicted": "negative"
+          }
+        ]
+      },
+      "additional_smoke": {
+        "size": 30,
+        "correct": 28,
+        "accuracy": 0.9333333333333333,
+        "macro_f1": 0.9326599326599326,
+        "per_label": {
+          "negative": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "neutral": {
+            "precision": 1.0,
+            "recall": 0.8,
+            "f1": 0.888888888888889
+          },
+          "positive": {
+            "precision": 0.8333333333333334,
+            "recall": 1.0,
+            "f1": 0.9090909090909091
+          }
+        },
+        "predictions": [
+          {
+            "text": "Спасибочки!",
+            "true": "positive",
+            "predicted": "positive"
+          },
+          {
+            "text": "Очень благодарен за заботу",
+            "true": "positive",
+            "predicted": "positive"
+          },
+          {
+            "text": "Обслужили замечательно",
+            "true": "positive",
+            "predicted": "positive"
+          },
+          {
+            "text": "Отличная покупка!",
+            "true": "positive",
+            "predicted": "positive"
+          },
+          {
+            "text": "Приятно иметь дело с этой командой",
+            "true": "positive",
+            "predicted": "positive"
+          },
+          {
+            "text": "Всё идеально подошло",
+            "true": "positive",
+            "predicted": "positive"
+          },
+          {
+            "text": "Осталась довольна",
+            "true": "positive",
+            "predicted": "positive"
+          },
+          {
+            "text": "Всем рекомендую",
+            "true": "positive",
+            "predicted": "positive"
+          },
+          {
+            "text": "Вещь великолепная",
+            "true": "positive",
+            "predicted": "positive"
+          },
+          {
+            "text": "С удовольствием буду заказывать",
+            "true": "positive",
+            "predicted": "positive"
+          },
+          {
+            "text": "Товар доставлен утром",
+            "true": "neutral",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Посылка весит три килограмма",
+            "true": "neutral",
+            "predicted": "positive"
+          },
+          {
+            "text": "В наборе четыре предмета",
+            "true": "neutral",
+            "predicted": "positive"
+          },
+          {
+            "text": "Заказ оформлен через сайт",
+            "true": "neutral",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Пока не открывал коробку",
+            "true": "neutral",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Цена примерно как в других магазинах",
+            "true": "neutral",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Покупка самая обычная",
+            "true": "neutral",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Проверю товар позже",
+            "true": "neutral",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Получил по указанному адресу",
+            "true": "neutral",
+            "predicted": "neutral"
+          },
+          {
+            "text": "В заказе указан синий цвет",
+            "true": "neutral",
+            "predicted": "neutral"
+          },
+          {
+            "text": "Не понравилось обслуживание",
+            "true": "negative",
+            "predicted": "negative"
+          },
+          {
+            "text": "Ужасный магазин",
+            "true": "negative",
+            "predicted": "negative"
+          },
+          {
+            "text": "Деньги не вернули",
+            "true": "negative",
+            "predicted": "negative"
+          },
+          {
+            "text": "Мне доставили сломанный товар",
+            "true": "negative",
+            "predicted": "negative"
+          },
+          {
+            "text": "Отвратительное качество",
+            "true": "negative",
+            "predicted": "negative"
+          },
+          {
+            "text": "Поддержка отказалась помогать",
+            "true": "negative",
+            "predicted": "negative"
+          },
+          {
+            "text": "Продавец грубил",
+            "true": "negative",
+            "predicted": "negative"
+          },
+          {
+            "text": "Не рекомендую покупать",
+            "true": "negative",
+            "predicted": "negative"
+          },
+          {
+            "text": "Спасибо, но качество кошмарное",
+            "true": "negative",
+            "predicted": "negative"
+          },
+          {
+            "text": "Товар совершенно бесполезен",
+            "true": "negative",
+            "predicted": "negative"
+          }
+        ]
+      }
+    }
+  },
+  "gratitude": {
+    "v1": {
+      "sentiment": "negative",
+      "confidence": 0.3368949298745657,
+      "probabilities": {
+        "negative": 0.3368949298745657,
+        "neutral": 0.3328771486810543,
+        "positive": 0.33022792144438
+      }
+    },
+    "augmented_nb": {
+      "sentiment": "positive",
+      "confidence": 0.5258082736759391,
+      "probabilities": {
+        "negative": 0.4741817132270011,
+        "neutral": 1.0013097059798672e-05,
+        "positive": 0.5258082736759391
+      }
+    },
+    "v2_hybrid": {
+      "sentiment": "positive",
+      "confidence": 0.8856530734950543,
+      "probabilities": {
+        "negative": 0.11382387413345213,
+        "neutral": 0.0005230523714936364,
+        "positive": 0.8856530734950543
+      }
+    }
+  },
+  "final_model": {
+    "name": "hybrid_naive_bayes_lexical_cues",
+    "size": 9,
+    "correct": 9,
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "per_label": {
+      "negative": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "neutral": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "positive": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    "predictions": [
+      {
+        "text": "Доставка сильно задержалась, курьер не предупредил",
+        "true": "negative",
+        "predicted": "negative"
+      },
+      {
+        "text": "Товар пришел поврежденным, качество ужасное",
+        "true": "negative",
+        "predicted": "negative"
+      },
+      {
+        "text": "Цена завышена, покупкой недоволен",
+        "true": "negative",
+        "predicted": "negative"
+      },
+      {
+        "text": "Доставка была обычная, товар нормальный",
+        "true": "neutral",
+        "predicted": "neutral"
+      },
+      {
+        "text": "Заказ получил, особых впечатлений нет",
+        "true": "neutral",
+        "predicted": "neutral"
+      },
+      {
+        "text": "Цена средняя, качество тоже среднее",
+        "true": "neutral",
+        "predicted": "neutral"
+      },
+      {
+        "text": "Доставка приехала быстро, упаковка целая, товар отличный, спасибо",
+        "true": "positive",
+        "predicted": "positive"
+      },
+      {
+        "text": "Очень понравилось качество товара и вежливый сервис",
+        "true": "positive",
+        "predicted": "positive"
+      },
+      {
+        "text": "Цена приятная, заказ оформили без проблем",
+        "true": "positive",
+        "predicted": "positive"
+      }
+    ]
+  }
+}

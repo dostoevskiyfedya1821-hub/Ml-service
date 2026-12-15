@@ -1,0 +1,1 @@
+PASS: 202 Python/JS predictions match in sentiment, topic and probabilities (tolerance 0.00011); UI single, empty, batch, CSV import, queue, details, export, filter and clear passed. Chromium on Linux, HTML loaded using set_content; file:// navigation restricted by test environment. Windows installer not executed.
